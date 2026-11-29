@@ -800,7 +800,7 @@ ${\color{#FF3060}಄}$ [rydenyuri](https://github.com/rydenyuri) N.1 **Rydens** 
 
 ${\color{#FF3060}಄}$ [rosesnchampagne](https://github.com/rosesnchampagne) N.1 **Amasai** shipper.ᐟ
 
-${\color{#FF3060}಄}$ [SephirahMalkuth](https://github.com/SephirahMalkuth) N.1 **Mayabura** shipper.ᐟ
+${\color{#FF3060}಄}$ [ScarletWeatherRhapsody](https://github.com/ScarletWeatherRhapsody) N.1 **Mayabura** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzianz) N.1 **Moonshell** shipper.ᐟ
 
