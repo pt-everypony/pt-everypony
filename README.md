@@ -52,7 +52,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Cutiest\ Ponies:}$ [sl4shingutz](https://github.com/sl4shingutz) ⸝ [pupfies](https://github.com/pupfies) ⸝ [constrz](https://github.com/constrz) ⸝ [V0RTlGERN](https://github.com/V0RTlGERN) ⸝ [ashulynnx](https://github.com/ashulynnx) ⸝ [LAVIEDOTOK](https://github.com/LAVIEDOTOK) ⸝ [lonesomestreet](https://github.com/lonesomestreet) ⸝ [MangoestMango](https://github.com/MangoestMango)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Cuddle\ Bug:}$ [Epaxialfx](https://github.com/Epaxialfx) ⸝ [dr-vanta](https://github.com/dr-vanta) ⸝ [livingforest](https://github.com/livingforest) ⸝ [KNIFERRIFIC](https://github.com/KNIFERRIFIC)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Cuddle\ Bug:}$ [Epaxialfx](https://github.com/Epaxialfx) ⸝ [dr-vanta](https://github.com/dr-vanta) ⸝ [livingforest](https://github.com/livingforest) ⸝ [KNIFERRIFIC](https://github.com/KNIFERRIFIC) ⸝ [xoxo1ia](https://github.com/xoxo1ia)
 
   <div align="right">
 
@@ -507,6 +507,8 @@ ${\color{#BF2A24}಄}$ [xxjardxgalf-yaoi69xx](https://github.com/xxjardxgalf-yao
 ${\color{#BF2A24}಄}$ [XNPXO](https://github.com/XNPXO) is pony town's **Pantalone** (Genshin Impact).ᐟ
 
 ${\color{#BF2A24}಄}$ [xyrvielle](https://github.com/xyrvielle) is pony town's **Lilia Vanrouge** (Disney Twisted Wonderland).ᐟ
+
+${\color{#BF2A24}಄}$ [xoxo1ia](https://github.com/xoxo1ia) is pony town's **Knocker** (Minecraft Horror).ᐟ
 
 ${\color{#BF2A24}಄}$ [yubelsrevenge](https://github.com/yubelsrevenge) is pony town's **Judai Yuki** (Yugioh GX).ᐟ
 
