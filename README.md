@@ -244,6 +244,8 @@ ${\color{#BF2A24}಄}$ [Ham-milton](https://github.com/Ham-milton) is pony town'
 
 ${\color{#BF2A24}಄}$ [HXTERICRANZZ](https://github.com/HXTERICRANZZ) is pony town's **Son Goku** (Dragon Ball).ᐟ
 
+${\color{#BF2A24}಄}$ [hug0vlad](https://github.com/hug0vlad) is pony town's **Hugo Vlad** (ZZZ).ᐟ
+
 ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town's **Itrapped** .ᐟ
 
 ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourhand) is pony town's **James Madison**.ᐟ
@@ -381,8 +383,6 @@ ${\color{#BF2A24}಄}$ [RadiantCity](https://github.com/RadiantCity) is pony tow
 ${\color{#BF2A24}಄}$ [ringodemon](https://github.com/ringodemon) is pony town's **Edward Elric** (Fullmetal Alchemist).ᐟ
 
 ${\color{#BF2A24}಄}$ [rydenyuri](https://github.com/rydenyuri) is pony town's **Ryan Ross** (Panic At The Disco).ᐟ
-
-${\color{#BF2A24}಄}$ [hug0vlad](https://github.com/hug0vlad) is pony town's **Hugo Vlad** (ZZZ).ᐟ
 
 ${\color{#BF2A24}಄}$ [ReplicaOfAffection](https://github.com/ReplicaOfAffection) is pony town's **Fukua** (Skullgirls).ᐟ
 
