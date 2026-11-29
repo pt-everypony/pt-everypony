@@ -518,6 +518,8 @@ ${\color{#BF2A24}಄}$ [yunilaili](https://github.com/yunilaili) is pony town's 
 
 ${\color{#BF2A24}಄}$ [zydr4t3](https://github.com/zydr4t3) is pony town's **Dan Mandel** (Dan VS.).ᐟ
 
+${\color{#BF2A24}಄}$ [zephhatred](https://github.com/zephhatred) is pony town's **Germany** (Countryhumans).ᐟ
+
 ${\color{#BF2A24}಄}$ [17footrollingdice](https://github.com/17footrollingdice) is pony town's **Shwe** (Russian Alphabet Lore Reloaded).ᐟ
 
 ${\color{#BF2A24}಄}$ [2099s](https://github.com/2099s) is pony town's **Miguel O'Hara** (ATSV/Marvel Comics).ᐟ
