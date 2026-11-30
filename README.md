@@ -226,6 +226,8 @@ ${\color{#BF2A24}಄}$ [G0reology](https://github.com/G0reology) is pony town's 
 
 ${\color{#BF2A24}಄}$ [glitterdagger](https://github.com/glitterdagger) is pony town's **White Peach Cookie** (Cookie Run Ovenbreak).ᐟ
 
+${\color{#BF2A24}಄}$ [G3RMA](https://github.com/G3RMA) is pony town's **Vinsmoke Reiju**.ᐟ
+
 ${\color{#BF2A24}಄}$ [hood-net](https://github.com/hood-net) is pony town's **Jason Todd** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [holl0wpvrple](https://github.com/holl0wpvrple) is pony town's **Satoru Gojo**.ᐟ
@@ -266,6 +268,8 @@ ${\color{#BF2A24}಄}$ [Kaban0z](https://github.com/Kaban0z) is pony town's **Ad
 
 ${\color{#BF2A24}಄}$ [Kurokaori](https://github.com/Kurokaori) is pony town's **Yatta The Pinata** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [kazutorawr](https://github.com/kazutorawr) is pony town's **Kazutora Hanemiya**.ᐟ
+
 ${\color{#BF2A24}಄}$ [Liquidsmooth](https://github.com/Iiquidsmooth) is pony town's **Eggchan**.ᐟ
 
 ${\color{#BF2A24}಄}$ [lcorp-wingfounder](https://github.com/lcorp-wingfounder) is pony town's **Ayin** (Lobotomy Corporation).ᐟ
@@ -283,6 +287,8 @@ ${\color{#BF2A24}಄}$ [lilwaynxz](https://github.com/lilwaynxz) is pony town's 
 ${\color{#BF2A24}಄}$ [literallyharkness](https://github.com/literallyharkness) is pony town's **agatha harkness** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [lacette](https://github.com/lacette) is pony town's **Mister Fantastic** (Marvel).ᐟ
+
+${\color{#BF2A24}಄}$ [LaffyTaffy-0](https://github.com/LaffyTaffy-0) is pony town's **Wifies** (Minecraft: The Search For The Leviathan ARG).ᐟ
 
 ${\color{#BF2A24}಄}$ [MASTEROFMETAL](https://github.com/MASTEROFMETAL) is pony town's **Draco** (Brawl Stars).ᐟ
 
@@ -450,6 +456,10 @@ ${\color{#BF2A24}಄}$ [silencedlove](https://github.com/silencedlove) is pony t
 
 ${\color{#BF2A24}಄}$ [SouHeroiDoMar](https://github.com/SouHeroiDoMar) is pony town's **Portugal** (Countryhumans/Countryballs).ᐟ
 
+${\color{#BF2A24}಄}$ [S0CIALLY-AWKWARD](https://github.com/S0CIALLY-AWKWARD) is pony town's **Lolbit** (FNAF).ᐟ
+
+${\color{#BF2A24}಄}$ [soapgaz](https://github.com/soapgaz) is pony town's **Simon Riley** (COD).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -483,6 +493,8 @@ ${\color{#BF2A24}಄}$ [TheSpoiledRiches](https://github.com/TheSpoiledRiches) i
 ${\color{#BF2A24}಄}$ [THE-DREAMENDING](https://github.com/THE-DREAMENDING) is pony town's **Don Quixote** (Limbus Company).ᐟ
 
 ${\color{#BF2A24}಄}$ [TheLongLongHoliday](https://github.com/TheLongLongHoliday) is pony town's **Lt. Commander Data** (Star Trek).ᐟ
+
+${\color{#BF2A24}಄}$ [timidcandle](https://github.com/timidcandle) is pony town's **Ink Sans** (Undertale AU).ᐟ
 
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
@@ -712,6 +724,8 @@ ${\color{#CC9543}಄}$ [H41ko0](https://github.com/H41ko0) is **Fire Ring's** (L
 
 ${\color{#CC9543}಄}$ [kiwiconiccc](https://github.com/kiwiconiccc) is **Dot Barrett's** (Mashle) yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [kazutorawr](https://github.com/kazutorawr) is **Kazutora Hanemiya's** yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [lovelydrug](https://github.com/lovelydrug) is **Sylus's** yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [Iwasbehindit](https://github.com/Iwasbehindit) is **Khonshu's** (Moonknight) yumeshipper.ᐟ
@@ -800,7 +814,7 @@ ${\color{#FF3060}಄}$ [rydenyuri](https://github.com/rydenyuri) N.1 **Rydens** 
 
 ${\color{#FF3060}಄}$ [rosesnchampagne](https://github.com/rosesnchampagne) N.1 **Amasai** shipper.ᐟ
 
-${\color{#FF3060}಄}$ [ScarletWeatherRhapsody](https://github.com/ScarletWeatherRhapsody) N.1 **Mayabura** shipper.ᐟ
+${\color{#FF3060}಄}$ [ScarletWeatherRhapsody](https://github.com/ScarletWeatherRhapsody) N.1 **creamcola** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzianz) N.1 **Moonshell** shipper.ᐟ
 
