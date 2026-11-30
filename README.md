@@ -888,6 +888,10 @@ ${\color{#00B47E}಄}$ [subsp4ce](https://github.com/subsp4ce) & [cometcarnage](
 
 ${\color{#00B47E}಄}$ [silencedlove](https://github.com/silencedlove) & [rosesnchampagne](https://github.com/rosesnchampagne) as pony town's **Amasai** duo.ᐟ
 
+${\color{#00B47E}಄}$ [soapgaz](https://github.com/soapgaz) & [frix6x](https://github.com/frix6x) as pony town's **Party Bashers** (Bear Alpha) couple.ᐟ
+
+${\color{#00B47E}಄}$ [soapgaz](https://github.com/soapgaz) & [vladzej](https://github.com/vladzej) as pony town's **Simon Riley & Makarov** (COD) duo.ᐟ
+
 ${\color{#00B47E}಄}$ [turntechDoghead](https://github.com/turntechDoghead) & [pouncedeleon](https://github.com/pouncedeleon) as pony town's **Dave Strider & Nepeta Leijon** duo.ᐟ
 
 ${\color{#00B47E}಄}$ [T0R4X](https://github.com/T0R4X) & [Noctiluvancy](https://github.com/Noctiluvancy) as pony town's **Heavymedic** (TF2) couple.ᐟ
