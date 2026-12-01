@@ -218,6 +218,8 @@ ${\color{#BF2A24}಄}$ [freelance-surgeon](https://github.com/freelance-surgeon)
 
 ${\color{#BF2A24}಄}$ [fragranceofhope](https://github.com/fragranceofhope) is pony town's **Flowery** (Deltarune).ᐟ
 
+${\color{#BF2A24}಄}$ [farronhart](https://github.com/farronhart) is pony town's **Evan Townshend** (Final Fantasy VII).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
