@@ -44,7 +44,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Well-known\ Players:}$ [denguemon](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Common\ Docks\ Dweller:}$ [teufeI](https://github.com/teufeI) ⸝ [swoocket](https://github.com/swoocket) ⸝ [buildermonyaoi](https://github.com/buildermonyaoi) ⸝ [pawfectangel](https://github.com/pawfectangel) ⸝ [pwppy](https://github.com/pwppy) ⸝ [PinkiePieExplosion](https://github.com/PinkiePieExplosion) ⸝ [W0unded-Sh0nk](https://github.com/W0unded-Sh0nk) ⸝ [doomedsoda](https://github.com/doomedsoda) ⸝ [ihatevines](https://github.com/ihatevines) ⸝ [perishallmortals](https://github.com/perishallmortals)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Awesome\ Sauces:}$ [dearvo idstar](https://github.com/dearvoidstar) ⸝ [wifiesh](https://github.com/wifiesh) ⸝ [spam-tune](https://github.com/spam-tune) ⸝ [andreslopper](https://github.com/andreslopper) ⸝ [Ghxzt13](https://github.com/Ghxzt13)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Awesome\ Sauces:}$ [dearvo idstar](https://github.com/dearvoidstar) ⸝ [wifiesh](https://github.com/wifiesh) ⸝ [spam-tune](https://github.com/spam-tune) ⸝ [andreslopper](https://github.com/andreslopper) ⸝ [Ghxzt13](https://github.com/Ghxzt13) ⸝ [Jollysoup](https://github.com/Jollysoup)
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards)
 
@@ -215,6 +215,8 @@ ${\color{#BF2A24}಄}$ [firepupp](https://github.com/Firepupp) is pony town's **
 ${\color{#BF2A24}಄}$ [f1refist](https://github.com/f1refist) is pony town's **Portgas D Ace** (One Piece).ᐟ
 
 ${\color{#BF2A24}಄}$ [freelance-surgeon](https://github.com/freelance-surgeon) is pony town's **Freelance Surgeon** (Endacopia).ᐟ
+
+${\color{#BF2A24}಄}$ [fragranceofhope](https://github.com/fragranceofhope) is pony town's **Flowery** (Deltarune).ᐟ
 
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
@@ -460,6 +462,10 @@ ${\color{#BF2A24}಄}$ [S0CIALLY-AWKWARD](https://github.com/S0CIALLY-AWKWARD) i
 
 ${\color{#BF2A24}಄}$ [soapgaz](https://github.com/soapgaz) is pony town's **Simon Riley** (COD).ᐟ
 
+${\color{#BF2A24}಄}$ [S0larSicle](https://github.com/S0larSicle) is pony town's **Facty** (Fact Attack Adventure).ᐟ
+
+${\color{#BF2A24}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is pony town's **Ticci Toby**.ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -533,6 +539,8 @@ ${\color{#BF2A24}಄}$ [yunilaili](https://github.com/yunilaili) is pony town's 
 ${\color{#BF2A24}಄}$ [zydr4t3](https://github.com/zydr4t3) is pony town's **Dan Mandel** (Dan VS.).ᐟ
 
 ${\color{#BF2A24}಄}$ [zephhatred](https://github.com/zephhatred) is pony town's **Germany** (Countryhumans).ᐟ
+
+${\color{#BF2A24}಄}$ [zandiik](https://github.com/zandiik) is pony town's **Dottore** (Genshin Impact).ᐟ
 
 ${\color{#BF2A24}಄}$ [17footrollingdice](https://github.com/17footrollingdice) is pony town's **Shwe** (Russian Alphabet Lore Reloaded).ᐟ
 
@@ -679,6 +687,8 @@ ${\color{#689031}಄}$ [XNPXO](https://github.com/XNPXO) fictkin/heavykins's **P
 
 ${\color{#689031}಄}$ [z4warud0](https://github.com/z4warud0) fictkin/heavykins's **Josuke Higashikata** (JJBA).ᐟ
 
+${\color{#689031}಄}$ [zandiik](https://github.com/zandiik) fictkin/heavykins's **Dottore** (Genshin Impact).ᐟ
+
 ${\color{#689031}಄}$ [5P-25](https://github.com/5P-25) fictkin/heavykins's **Five Pebbles** (Rain World).ᐟ
 
 ${\color{#689031}಄}$ [0SEVN7](https://github.com/0SEVN7) fictkin/heavykins's **007n7** (Roblox/Forsaken).ᐟ
@@ -726,6 +736,8 @@ ${\color{#CC9543}಄}$ [kiwiconiccc](https://github.com/kiwiconiccc) is **Dot Ba
 
 ${\color{#CC9543}಄}$ [kazutorawr](https://github.com/kazutorawr) is **Kazutora Hanemiya's** yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [katelaswells](https://github.com/katelaswells) is **Kate Laswell's** yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [lovelydrug](https://github.com/lovelydrug) is **Sylus's** yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [Iwasbehindit](https://github.com/Iwasbehindit) is **Khonshu's** (Moonknight) yumeshipper.ᐟ
@@ -752,7 +764,9 @@ ${\color{#CC9543}಄}$ [starfollower](https://github.com/starfollower) is **Swor
 
 ${\color{#CC9543}಄}$ [sicklyrose](https://github.com/sicklyrose) is **Byakuya Togami's** Mirrorsharing yumeshipper.ᐟ
 
-${\color{#CC9543}಄}$ [ThosePizz4s](https://github.com/ThosePizz4s) is **Apart** (Sakamoto Days) yumeshipper.ᐟ
+${\color{#CC9543}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is **Tim Wright's** yumeshipper.ᐟ
+
+${\color{#CC9543}಄}$ [ThosePizz4s](https://github.com/ThosePizz4s) is **Apart's** (Sakamoto Days) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [VAMPIRE-SPAWN](https://github.com/VAMPIRE-SPAWN) is **Astarion's** (Baldurs Gate 3) yumeshipper.ᐟ
 
@@ -819,6 +833,8 @@ ${\color{#FF3060}಄}$ [ScarletWeatherRhapsody](https://github.com/ScarletWeathe
 ${\color{#FF3060}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzianz) N.1 **Moonshell** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [spam-tune](https://github.com/spam-tune) N.1 **Spamtenna** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [soapgaz](https://github.com/soapgaz) N.1 **soapgaz** (COD) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
 
