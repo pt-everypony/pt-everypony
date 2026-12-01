@@ -220,6 +220,8 @@ ${\color{#BF2A24}಄}$ [fragranceofhope](https://github.com/fragranceofhope) is 
 
 ${\color{#BF2A24}಄}$ [farronhart](https://github.com/farronhart) is pony town's **Evan Townshend** (Final Fantasy VII).ᐟ
 
+${\color{#BF2A24}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) is pony town's **Finn The Fishbowl** (Dandy's World).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
@@ -602,6 +604,8 @@ ${\color{#689031}಄}$ [forgedshadows](https://github.com/forgedshadows) fictkin
 ${\color{#689031}಄}$ [FORENSIC-AUTOPSY](https://github.com/FORENSIC-AUTOPSY) fictkin/heavykins's **Boothill** (Honkai Star Rail).ᐟ
 
 ${\color{#689031}಄}$ [flaskofvodka](https://github.com/flaskofvodka) fictkin/heavykins's **Tom** (Eddsworld).ᐟ
+
+${\color{#689031}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) fictkin/heavykins's **Finn The Fishbowl** (Dandy's World).ᐟ
 
 ${\color{#689031}಄}$ [god-of-stories](https://github.com/god-of-stories) fictkin/heavykins's **Loki Laufeyson** (Marvel).ᐟ
 
