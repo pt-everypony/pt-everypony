@@ -102,6 +102,8 @@ ${\color{#BF2A24}಄}$ [AEDD0](https://github.com/AEDD0) is pony town's **Hohenh
 
 ${\color{#BF2A24}಄}$ [amechanirl](https://github.com/amechanirl) is pony town's **Ame-Chan/Kangel** (Needy Streamer Overload).ᐟ
 
+${\color{#BF2A24}಄}$ [aave-aarnivalkea](https://github.com/aave-aarnivalkea) is pony town's **Flins** (Genshin Impact).ᐟ
+
 ${\color{#BF2A24}಄}$ [Bigguykoi](https://github.com/BIGGUYKOI) is pony town's **Tony Stark** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [blindidolworship](https://github.com/blindidolworship) is pony town's **Wallter Brickstone** (Regretevator).ᐟ
@@ -153,6 +155,10 @@ ${\color{#BF2A24}಄}$ [chromisawakening](https://github.com/chromisawakening) i
 ${\color{#BF2A24}಄}$ [ClubPentagon](https://github.com/ClubPentagon) is pony town's **Nam-Gyu** (Squid Game).ᐟ
 
 ${\color{#BF2A24}಄}$ [cosmooirl](https://github.com/cosmooirl) is pony town's **Curse the Hedgehog** (Curse Of X).ᐟ
+
+${\color{#BF2A24}಄}$ [crumbbii](https://github.com/crumbbii) is pony town's **Peter Parker** (Marvel).ᐟ
+
+${\color{#BF2A24}಄}$ [chIoroform](https://github.com/chIoroform) is pony town's **Doctor Strange**.ᐟ
 
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
@@ -261,6 +267,8 @@ ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourh
 ${\color{#BF2A24}಄}$ [Jeverus](https://github.com/Jeverus) is pony town's **Slasher** (Forsaken).ᐟ
 
 ${\color{#BF2A24}಄}$ [jsschlatt](https://github.com/jsschlatt) is pony town's **Jschlatt** (MCYT).ᐟ
+
+${\color{#BF2A24}಄}$ [jasonduvai](https://github.com/jasonduvai) is pony town's **Jason Duval** (GTA 6).ᐟ
 
 ${\color{#BF2A24}಄}$ [kittyypop](https://github.com/kittyypop) is pony town's **Eunoia** (Frozen Soul/Dream Game).ᐟ
 
@@ -381,6 +389,8 @@ ${\color{#BF2A24}಄}$ [puppyfes](https://github.com/PUPPYFES) is pony town's **
 ${\color{#BF2A24}಄}$ [pupvalite](https://github.com/pupvalite) is pony town's **Astro Novalite** (Dandys World).ᐟ
 
 ${\color{#BF2A24}಄}$ [partipoisun](https://github.com/partipoisun) is pony town's **Ellis** (Left 4 Dead 2).ᐟ
+
+${\color{#BF2A24}಄}$ [PolishDrBirkin](https://github.com/PolishDrBirkin) is pony town's **Defernull Big Shot Spamton**.ᐟ
 
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
@@ -506,6 +516,8 @@ ${\color{#BF2A24}಄}$ [TheLongLongHoliday](https://github.com/TheLongLongHolida
 
 ${\color{#BF2A24}಄}$ [timidcandle](https://github.com/timidcandle) is pony town's **Ink Sans** (Undertale AU).ᐟ
 
+${\color{#BF2A24}಄}$ [thesorrowingbody](https://github.com/thesorrowingbody) is pony town's **Sunday** (Honkai Star Rail).ᐟ
+
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
 ${\color{#BF2A24}಄}$ [V0RTlGERN](https://github.com/V0RTlGERN) is pony town's **Oberon Vortigern** (Fate/Grand order).ᐟ
@@ -523,6 +535,8 @@ ${\color{#BF2A24}಄}$ [vladzej](https://github.com/vladzej) is pony town's **Ma
 ${\color{#BF2A24}಄}$ [wonderdream404](https://github.com/wonderdream404) is pony town's **Yveltal** (Pokémon).ᐟ
 
 ${\color{#BF2A24}಄}$ [WhenTheSUNdreams](https://github.com/WhenTheSUNdreams) is pony town's **Gebura** (Project Moon).ᐟ
+
+${\color{#BF2A24}಄}$ [WanderersWife](https://github.com/WanderersWife) is pony town's **Scaramouche** (Genshin Impact).ᐟ
 
 ${\color{#BF2A24}಄}$ [xxjardxgalf-yaoi69xx](https://github.com/xxjardxgalf-yaoi69xx) is pony town's **Jard** (Evade).ᐟ
 
