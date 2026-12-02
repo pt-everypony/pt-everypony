@@ -264,6 +264,8 @@ ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town'
 
 ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourhand) is pony town's **James Madison**.ᐟ
 
+${\color{#BF2A24}಄}$ [injectinemedessa](https://github.com/injectinemedessa) is pony town's **Medessa Injectine** (Dandy’s World).ᐟ
+
 ${\color{#BF2A24}಄}$ [Jeverus](https://github.com/Jeverus) is pony town's **Slasher** (Forsaken).ᐟ
 
 ${\color{#BF2A24}಄}$ [jsschlatt](https://github.com/jsschlatt) is pony town's **Jschlatt** (MCYT).ᐟ
