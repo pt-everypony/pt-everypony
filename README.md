@@ -46,7 +46,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Common\ Docks\ Dweller:}$ [teufeI](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Awesome\ Sauces:}$ [dearvo idstar](https://github.com/dearvoidstar) ⸝ [wifiesh](https://github.com/wifiesh) ⸝ [spam-tune](https://github.com/spam-tune) ⸝ [andreslopper](https://github.com/andreslopper) ⸝ [Ghxzt13](https://github.com/Ghxzt13) ⸝ [Jollysoup](https://github.com/Jollysoup)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards) ⸝ [princezammies](https://github.com/princezammies)
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](https://github.com/heartofhope) ⸝ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) ⸝ [Chemicalshot](https://github.com/Chemicalshot) ⸝ [puppyfes](https://github.com/PUPPYFES) ⸝ [rosesnchampagne](https://github.com/rosesnchampagne) ⸝ [HXTERICRANZZ](https://github.com/HXTERICRANZZ)
 
@@ -204,6 +204,8 @@ ${\color{#BF2A24}಄}$ [elli0tthec00ll](https://github.com/elli0tthec00ll) is po
 
 ${\color{#BF2A24}಄}$ [erIkonig](https://github.com/erIkonig) is pony town's **Heathcliff**.ᐟ
 
+${\color{#BF2A24}಄}$ [enkandikka](https://github.com/enkandikka) is pony town's **Jack Twist** (Brokeback Mountain).ᐟ
+
 ${\color{#BF2A24}಄}$ [fukounagirl](https://github.com/fukounagirl) is pony town's **Kaveh** (Genshin Impact).ᐟ
 
 ${\color{#BF2A24}಄}$ [freakedoutboy](https://github.com/freakedoutboy) is pony town's **Michelangelo** (TMNT 2012).ᐟ
@@ -259,6 +261,8 @@ ${\color{#BF2A24}಄}$ [Ham-milton](https://github.com/Ham-milton) is pony town'
 ${\color{#BF2A24}಄}$ [HXTERICRANZZ](https://github.com/HXTERICRANZZ) is pony town's **Son Goku** (Dragon Ball).ᐟ
 
 ${\color{#BF2A24}಄}$ [hug0vlad](https://github.com/hug0vlad) is pony town's **Hugo Vlad** (ZZZ).ᐟ
+
+${\color{#BF2A24}಄}$ [heartofcommie](https://github.com/heartofcommie) is pony town's **USSR** (Countryhumans).ᐟ
 
 ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town's **Itrapped** .ᐟ
 
@@ -331,6 +335,8 @@ ${\color{#BF2A24}಄}$ [MxPuzzles](https://github.com/MxPuzzles) is pony town's 
 ${\color{#BF2A24}಄}$ [minidizky](https://github.com/minidizky) is pony town's **MiniDisky** (Animatic Battle).ᐟ
 
 ${\color{#BF2A24}಄}$ [MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R) is pony town's **Haebeom Kwon** (Our Sunny Days).ᐟ
+
+${\color{#BF2A24}಄}$ [MYlastgoodby3](https://github.com/MYlastgoodby3) is pony town's **Mipha** (Legend Of Zelda BOTW).ᐟ
 
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
@@ -482,6 +488,8 @@ ${\color{#BF2A24}಄}$ [S0larSicle](https://github.com/S0larSicle) is pony town'
 
 ${\color{#BF2A24}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is pony town's **Ticci Toby**.ᐟ
 
+${\color{#BF2A24}಄}$ [skyesogoofy](https://github.com/skyesogoofy) is pony town's **The Hood/Parker Robbins!** (Marvel).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -520,6 +528,8 @@ ${\color{#BF2A24}಄}$ [timidcandle](https://github.com/timidcandle) is pony tow
 
 ${\color{#BF2A24}಄}$ [thesorrowingbody](https://github.com/thesorrowingbody) is pony town's **Sunday** (Honkai Star Rail).ᐟ
 
+${\color{#BF2A24}಄}$ [TheDelilahKeen](https://github.com/TheDelilahKeen) is pony town's **Delilah Keen** (Dandy's World).ᐟ
+
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
 ${\color{#BF2A24}಄}$ [V0RTlGERN](https://github.com/V0RTlGERN) is pony town's **Oberon Vortigern** (Fate/Grand order).ᐟ
@@ -533,6 +543,8 @@ ${\color{#BF2A24}಄}$ [Viinixxs](https://github.com/Viinixxs) is pony town's **
 ${\color{#BF2A24}಄}$ [vnPipette](https://github.com/vnPipette) is pony town's **Spinel** (Steven Universe).ᐟ
 
 ${\color{#BF2A24}಄}$ [vladzej](https://github.com/vladzej) is pony town's **Makarov** (COD).ᐟ
+
+${\color{#BF2A24}಄}$ [victimtwo](https://github.com/victimtwo) is pony town's **Carmen** (Lobotomy Corporation).ᐟ
 
 ${\color{#BF2A24}಄}$ [wonderdream404](https://github.com/wonderdream404) is pony town's **Yveltal** (Pokémon).ᐟ
 
