@@ -490,6 +490,8 @@ ${\color{#BF2A24}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is pony town'
 
 ${\color{#BF2A24}಄}$ [skyesogoofy](https://github.com/skyesogoofy) is pony town's **The Hood/Parker Robbins!** (Marvel).ᐟ
 
+${\color{#BF2A24}಄}$ [shotgunsinners](https://github.com/shotgunsinners) is pony town's **Kaeya** (Genshin Impact).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
