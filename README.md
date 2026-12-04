@@ -402,6 +402,8 @@ ${\color{#BF2A24}಄}$ [partipoisun](https://github.com/partipoisun) is pony tow
 
 ${\color{#BF2A24}಄}$ [PolishDrBirkin](https://github.com/PolishDrBirkin) is pony town's **Defernull Big Shot Spamton**.ᐟ
 
+${\color{#BF2A24}಄}$ [pebbledays](https://github.com/pebbledays) is pony town's **Pebble** (Dandy's World).ᐟ
+
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
 ${\color{#BF2A24}಄}$ [RE0-MIKAGE](https://github.com/RE0-MIKAGE) is pony town's **Reo Mikage**.ᐟ
