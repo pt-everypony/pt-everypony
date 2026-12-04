@@ -230,6 +230,8 @@ ${\color{#BF2A24}಄}$ [farronhart](https://github.com/farronhart) is pony town'
 
 ${\color{#BF2A24}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) is pony town's **Finn The Fishbowl** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [faintangel](https://github.com/faintangel) is pony town's **Joey Jordison** (Slipknot Band).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
@@ -464,8 +466,6 @@ ${\color{#BF2A24}಄}$ [saezushi](https://github.com/saezushi) is pony town's **
 
 ${\color{#BF2A24}಄}$ [S9okeishere](https://github.com/S9okeishere) is pony town's **Commander** (UUSMP).ᐟ
 
-${\color{#BF2A24}಄}$ [sextaping](https://github.com/sextaping) is pony town's **Joey Jordison** (Slipknot Band).ᐟ
-
 ${\color{#BF2A24}಄}$ [saucebxsss](https://github.com/saucebxsss) is pony town's **Katie B** (QSMP).ᐟ
 
 ${\color{#BF2A24}಄}$ [ShinyAbolish](https://github.com/ShinyAbolish) is pony town's **Abolish Regret**.ᐟ
@@ -491,6 +491,8 @@ ${\color{#BF2A24}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is pony town'
 ${\color{#BF2A24}಄}$ [skyesogoofy](https://github.com/skyesogoofy) is pony town's **The Hood/Parker Robbins!** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [shotgunsinners](https://github.com/shotgunsinners) is pony town's **Kaeya** (Genshin Impact).ᐟ
+
+${\color{#BF2A24}಄}$ [selev3r](https://github.com/selev3r) is pony town's **Selever** (FNF).ᐟ
 
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
