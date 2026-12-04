@@ -534,6 +534,8 @@ ${\color{#BF2A24}಄}$ [TheDelilahKeen](https://github.com/TheDelilahKeen) is po
 
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
+${\color{#BF2A24}಄}$ [US3R-N4M317](https://github.com/US3R-N4M317) is pony town's **Wirt** (Over The Garden Wall).ᐟ
+
 ${\color{#BF2A24}಄}$ [V0RTlGERN](https://github.com/V0RTlGERN) is pony town's **Oberon Vortigern** (Fate/Grand order).ᐟ
 
 ${\color{#BF2A24}಄}$ [vraxyn](https://github.com/vraxyn) is pony town's **Matsukaze Tenma** (Inazuma Eleven).ᐟ
@@ -871,6 +873,8 @@ ${\color{#FF3060}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzian
 ${\color{#FF3060}಄}$ [spam-tune](https://github.com/spam-tune) N.1 **Spamtenna** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [soapgaz](https://github.com/soapgaz) N.1 **soapgaz** (COD) shipper.ᐟ
+
+${\color{#FF3060}಄}$ [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) N.1 **Moonberry** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
 
