@@ -104,6 +104,8 @@ ${\color{#BF2A24}಄}$ [amechanirl](https://github.com/amechanirl) is pony town'
 
 ${\color{#BF2A24}಄}$ [aave-aarnivalkea](https://github.com/aave-aarnivalkea) is pony town's **Flins** (Genshin Impact).ᐟ
 
+${\color{#BF2A24}಄}$ [ann1hilation](https://github.com/ann1hilation) is pony town's **Tyler Durden** (Fight Club).ᐟ
+
 ${\color{#BF2A24}಄}$ [Bigguykoi](https://github.com/BIGGUYKOI) is pony town's **Tony Stark** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [blindidolworship](https://github.com/blindidolworship) is pony town's **Wallter Brickstone** (Regretevator).ᐟ
@@ -232,6 +234,8 @@ ${\color{#BF2A24}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) is po
 
 ${\color{#BF2A24}಄}$ [faintangel](https://github.com/faintangel) is pony town's **Joey Jordison** (Slipknot Band).ᐟ
 
+${\color{#BF2A24}಄}$ [frankieroirl](https://github.com/frankieroirl) is pony town's **Frank Iero** (MCR).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
@@ -333,8 +337,6 @@ ${\color{#BF2A24}಄}$ [mortisfication](https://github.com/mortisfication) is po
 ${\color{#BF2A24}಄}$ [meichuu](https://github.com/meichuu) is pony town's **Newt** (Maze Runner).ᐟ
 
 ${\color{#BF2A24}಄}$ [MxPuzzles](https://github.com/MxPuzzles) is pony town's **Mr. Puzzles** (Calling All Villains/SMG4).ᐟ
-
-${\color{#BF2A24}಄}$ [minidizky](https://github.com/minidizky) is pony town's **MiniDisky** (Animatic Battle).ᐟ
 
 ${\color{#BF2A24}಄}$ [MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R) is pony town's **Haebeom Kwon** (Our Sunny Days).ᐟ
 
@@ -496,6 +498,10 @@ ${\color{#BF2A24}಄}$ [shotgunsinners](https://github.com/shotgunsinners) is po
 
 ${\color{#BF2A24}಄}$ [selev3r](https://github.com/selev3r) is pony town's **Selever** (FNF).ᐟ
 
+${\color{#BF2A24}಄}$ [socialfivee](https://github.com/socialfivee) is pony town's **Social Five** (Enneagrams).ᐟ
+
+${\color{#BF2A24}಄}$ [sa9arata](https://github.com/sa9arata) is pony town's **Saparata** (MCYT).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -536,6 +542,8 @@ ${\color{#BF2A24}಄}$ [thesorrowingbody](https://github.com/thesorrowingbody) i
 
 ${\color{#BF2A24}಄}$ [TheDelilahKeen](https://github.com/TheDelilahKeen) is pony town's **Delilah Keen** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [TeaReverie](https://github.com/TeaReverie) is pony town's **Rafayel** (Love And Deepspace).ᐟ
+
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
 ${\color{#BF2A24}಄}$ [US3R-N4M317](https://github.com/US3R-N4M317) is pony town's **Wirt** (Over The Garden Wall).ᐟ
@@ -553,6 +561,8 @@ ${\color{#BF2A24}಄}$ [vnPipette](https://github.com/vnPipette) is pony town's 
 ${\color{#BF2A24}಄}$ [vladzej](https://github.com/vladzej) is pony town's **Makarov** (COD).ᐟ
 
 ${\color{#BF2A24}಄}$ [victimtwo](https://github.com/victimtwo) is pony town's **Carmen** (Lobotomy Corporation).ᐟ
+
+${\color{#BF2A24}಄}$ [VERDlCT](https://github.com/VERDlCT) is pony town's **Mr Wpnz** (Calling All Villains/SMG4).ᐟ
 
 ${\color{#BF2A24}಄}$ [wonderdream404](https://github.com/wonderdream404) is pony town's **Yveltal** (Pokémon).ᐟ
 
@@ -951,6 +961,8 @@ ${\color{#00B47E}಄}$ [silencedlove](https://github.com/silencedlove) & [rosesn
 ${\color{#00B47E}಄}$ [soapgaz](https://github.com/soapgaz) & [frix6x](https://github.com/frix6x) as pony town's **Party Bashers** (Bear Alpha) couple.ᐟ
 
 ${\color{#00B47E}಄}$ [soapgaz](https://github.com/soapgaz) & [vladzej](https://github.com/vladzej) as pony town's **Simon Riley & Makarov** (COD) duo.ᐟ
+
+${\color{#00B47E}಄}$ [Supreme-Angel](https://github.com/Supreme-Angel) & [Omi-lover](https://github.com/Omi-lover) as pony town's **Gabriel & V1** (Ultrakill) couple.ᐟ
 
 ${\color{#00B47E}಄}$ [turntechDoghead](https://github.com/turntechDoghead) & [pouncedeleon](https://github.com/pouncedeleon) as pony town's **Dave Strider & Nepeta Leijon** duo.ᐟ
 
