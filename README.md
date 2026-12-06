@@ -444,6 +444,8 @@ ${\color{#BF2A24}಄}$ [r0wlys](https://github.com/r0wlys) is pony town's **Link
 
 ${\color{#BF2A24}಄}$ [rosesnchampagne](https://github.com/rosesnchampagne) is pony town's **Rantaro Amami** (Danganronpa).ᐟ
 
+${\color{#BF2A24}಄}$ [R0DRICK-HEFFLEY](https://github.com/R0DRICK-HEFFLEY) is pony town's **Rafael Camara** (F1).ᐟ
+
 ${\color{#BF2A24}಄}$ [SillyRynz](https://github.com/SillyRynz) is pony town's **Red Velvet Cookie** (CRK).ᐟ
 
 ${\color{#BF2A24}಄}$ [Sxarixiez](https://github.com/Sxarixiez) is pony town's **Subspace Tripmine** (Phighting).ᐟ
