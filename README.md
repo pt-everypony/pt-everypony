@@ -120,6 +120,8 @@ ${\color{#BF2A24}಄}$ [bannysuperman](https://github.com/bannysuperman) is pony
 
 ${\color{#BF2A24}಄}$ [b0nGwAtEr-o0](https://github.com/b0nGwAtEr-o0) is pony town's **Tavros Nitram** (Homestuck).ᐟ
 
+${\color{#BF2A24}಄}$ [B00SF3R](https://github.com/B00SF3R) is pony town's **Boosfer** (MCYT).ᐟ
+
 ${\color{#BF2A24}಄}$ [Chemicalshot](https://github.com/Chemicalshot) is pony town's **Wemmbu**.ᐟ
 
 ${\color{#BF2A24}಄}$ [cashreggister](https://github.com/cashreggister) is pony town's **Goomy** (Pokémon).ᐟ
@@ -248,6 +250,8 @@ ${\color{#BF2A24}಄}$ [glitterdagger](https://github.com/glitterdagger) is pony
 
 ${\color{#BF2A24}಄}$ [G3RMA](https://github.com/G3RMA) is pony town's **Vinsmoke Reiju**.ᐟ
 
+${\color{#BF2A24}಄}$ [gorespit](https://github.com/gorespit) is pony town's **Vittorino** (8:11).ᐟ
+
 ${\color{#BF2A24}಄}$ [hood-net](https://github.com/hood-net) is pony town's **Jason Todd** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [holl0wpvrple](https://github.com/holl0wpvrple) is pony town's **Satoru Gojo**.ᐟ
@@ -270,11 +274,15 @@ ${\color{#BF2A24}಄}$ [hug0vlad](https://github.com/hug0vlad) is pony town's **
 
 ${\color{#BF2A24}಄}$ [heartofcommie](https://github.com/heartofcommie) is pony town's **USSR** (Countryhumans).ᐟ
 
+${\color{#BF2A24}಄}$ [Hey1tzAtlas](https://github.com/Hey1tzAtlas) is pony town's **Timeshadow Cookie** (CRK).ᐟ
+
 ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town's **Itrapped** .ᐟ
 
 ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourhand) is pony town's **James Madison**.ᐟ
 
 ${\color{#BF2A24}಄}$ [injectinemedessa](https://github.com/injectinemedessa) is pony town's **Medessa Injectine** (Dandy’s World).ᐟ
+
+${\color{#BF2A24}಄}$ [ivokltz](https://github.com/ivokltz) is pony town's **Tom Kaulitz** (Tokio Hotel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Jeverus](https://github.com/Jeverus) is pony town's **Slasher** (Forsaken).ᐟ
 
@@ -342,6 +350,8 @@ ${\color{#BF2A24}಄}$ [MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R) is 
 
 ${\color{#BF2A24}಄}$ [MYlastgoodby3](https://github.com/MYlastgoodby3) is pony town's **Mipha** (Legend Of Zelda BOTW).ᐟ
 
+${\color{#BF2A24}಄}$ [moe-est](https://github.com/moe-est) is pony town's **Gourdy Holloway** (Dandy's World).ᐟ
+
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
 ${\color{#BF2A24}಄}$ [nnyanruto](https://github.com/nnyanruto) is pony town's **Naruto Uzumaki**.ᐟ
@@ -374,6 +384,8 @@ ${\color{#BF2A24}಄}$ [oraclegordon](https://github.com/oraclegordon) is pony t
 
 ${\color{#BF2A24}಄}$ [OutCold800](https://github.com/OutCold800) is pony town's **Ice Bear** (Medved).ᐟ
 
+${\color{#BF2A24}಄}$ [opioiid](https://github.com/OPIOIID) is pony town's **Hot Pants**.ᐟ
+
 ${\color{#BF2A24}಄}$ [pupfies](https://github.com/pupfies) is pony town's **Wifies**.ᐟ
 
 ${\color{#BF2A24}಄}$ [promiseduo](https://github.com/promiseduo) is pony town's **Jaden_man**.ᐟ
@@ -405,6 +417,8 @@ ${\color{#BF2A24}಄}$ [partipoisun](https://github.com/partipoisun) is pony tow
 ${\color{#BF2A24}಄}$ [PolishDrBirkin](https://github.com/PolishDrBirkin) is pony town's **Defernull Big Shot Spamton**.ᐟ
 
 ${\color{#BF2A24}಄}$ [pebbledays](https://github.com/pebbledays) is pony town's **Pebble** (Dandy's World).ᐟ
+
+${\color{#BF2A24}಄}$ [popfetti](https://github.com/popfetti) is pony town's **Poppy** (Dandy's World).ᐟ
 
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
@@ -501,6 +515,8 @@ ${\color{#BF2A24}಄}$ [selev3r](https://github.com/selev3r) is pony town's **Se
 ${\color{#BF2A24}಄}$ [socialfivee](https://github.com/socialfivee) is pony town's **Social Five** (Enneagrams).ᐟ
 
 ${\color{#BF2A24}಄}$ [sa9arata](https://github.com/sa9arata) is pony town's **Saparata** (MCYT).ᐟ
+
+${\color{#BF2A24}಄}$ [suguruberry](https://github.com/suguruberry) is pony town's **Batman** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
@@ -620,6 +636,8 @@ ${\color{#689031}಄}$ [AppleBurst](https://github.com/AppleBurst) fictkin/heavy
 ${\color{#689031}಄}$ [amechanirl](https://github.com/amechanirl) fictkin/heavykins's **Ame-chan/Kangel** (Needy Streamer Overload).ᐟ
 
 ${\color{#689031}಄}$ [BluuJayymes](https://github.com/BluuJayymes) fictkin/heavykins's **Leon Kennedy** (Resident evil).ᐟ
+
+${\color{#689031}಄}$ [B00SF3R](https://github.com/B00SF3R) fictkin/heavykins's **Boosfer** (MCYT).ᐟ
 
 ${\color{#689031}಄}$ [Cuddling-Encouraged-heavily-Dnc](https://github.com/Cuddling-Encouraged-heavily-Dnc) fictkin/heavykins's **Aubree**.ᐟ
 
@@ -784,6 +802,8 @@ ${\color{#CC9543}಄}$ [f4ng3d0utt](https://github.com/f4ng3d0utt) is **Toji Fus
 
 ${\color{#CC9543}಄}$ [H41ko0](https://github.com/H41ko0) is **Fire Ring's** (Let Him Go) yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [Hey1tzAtlas](https://github.com/Hey1tzAtlas) is **Timeshadow Cookie's** (CRK) yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [kiwiconiccc](https://github.com/kiwiconiccc) is **Dot Barrett's** (Mashle) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [kazutorawr](https://github.com/kazutorawr) is **Kazutora Hanemiya's** yumeshipper.ᐟ
@@ -801,6 +821,8 @@ ${\color{#CC9543}಄}$ [mydearmeIancholy](https://github.com/mydearmeIancholy) i
 ${\color{#CC9543}಄}$ [meichuu](https://github.com/meichuu) is **Fred Weasley's** (HP) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [mandela-net](https://github.com/mandela-net) is **Guest 1337's** yumeshipper.ᐟ
+
+${\color{#CC9543}಄}$ [moe-est](https://github.com/moe-est) is **Archangel Gabriel's**  (TMC) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [naturalharmoniaa](https://github.com/naturalharmoniaa) is **Natural Harmonia Gropius's** (Pokémon) yumeshipper.ᐟ
 
@@ -874,6 +896,8 @@ ${\color{#FF3060}಄}$ [Pixel8tedfaygo](https://github.com/Pixel8tedfaygo) N.1 *
 
 ${\color{#FF3060}಄}$ [PPolarity](https://github.com/PPolarity) N.1 **Suzalulu** shipper.ᐟ
 
+${\color{#FF3060}಄}$ [popfetti](https://github.com/popfetti) N.1 **Yatta x Poppy** shipper.ᐟ
+
 ${\color{#FF3060}಄}$ [r0ttendeer](https://github.com/r0ttendeer) N.1 **Simosh** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [rydenyuri](https://github.com/rydenyuri) N.1 **Rydens** shipper.ᐟ
@@ -945,6 +969,8 @@ ${\color{#00B47E}಄}$ [N0VALIT3](https://github.com/N0VALIT3) & [ss0rucr](https
 ${\color{#00B47E}಄}$ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) & [MangoestMango](https://github.com/MangoestMango) as pony town's **Xqree & Falsity** duo.ᐟ
 
 ${\color{#00B47E}಄}$ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) & [ThosePizz4s](https://github.com/ThosePizz4s) & [LawrieLover](https://github.com/LawrieLover) as pony town's goated **TSMP** trio.ᐟ
+
+${\color{#00B47E}಄}$ [opioiid](https://github.com/OPIOIID) & [itazura-tenshi](https://github.com/itazura-tenshi) as pony town's **Dinopants** (Diego & Hot Pants) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [PLANETLORDD](https://github.com/PLANETLORDD) & [doomsdayduo](https://github.com/DOOMSDAYDUO) as pony town's **Pride** (Lifesteal) duo.ᐟ
 
