@@ -46,7 +46,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Common\ Docks\ Dweller:}$ [teufeI](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Awesome\ Sauces:}$ [dearvo idstar](https://github.com/dearvoidstar) ⸝ [wifiesh](https://github.com/wifiesh) ⸝ [spam-tune](https://github.com/spam-tune) ⸝ [andreslopper](https://github.com/andreslopper) ⸝ [Ghxzt13](https://github.com/Ghxzt13) ⸝ [Jollysoup](https://github.com/Jollysoup)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards) ⸝ [princezammies](https://github.com/princezammies)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards) ⸝ [princezammies](https://github.com/princezammies) ⸝ [vladzej](https://github.com/vladzej)
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](https://github.com/heartofhope) ⸝ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) ⸝ [Chemicalshot](https://github.com/Chemicalshot) ⸝ [puppyfes](https://github.com/PUPPYFES) ⸝ [rosesnchampagne](https://github.com/rosesnchampagne) ⸝ [HXTERICRANZZ](https://github.com/HXTERICRANZZ)
 
@@ -105,6 +105,8 @@ ${\color{#BF2A24}಄}$ [amechanirl](https://github.com/amechanirl) is pony town'
 ${\color{#BF2A24}಄}$ [aave-aarnivalkea](https://github.com/aave-aarnivalkea) is pony town's **Flins** (Genshin Impact).ᐟ
 
 ${\color{#BF2A24}಄}$ [ann1hilation](https://github.com/ann1hilation) is pony town's **Tyler Durden** (Fight Club).ᐟ
+
+${\color{#BF2A24}಄}$ [angeldearest](https://github.com/angeldearest) is pony town's **Castiel Novak** (Supernatural).ᐟ
 
 ${\color{#BF2A24}಄}$ [Bigguykoi](https://github.com/BIGGUYKOI) is pony town's **Tony Stark** (Marvel).ᐟ
 
@@ -397,6 +399,8 @@ ${\color{#BF2A24}಄}$ [nexxiro](https://github.com/nexxiro) is pony town's **Ro
 ${\color{#BF2A24}಄}$ [n2vein3](https://github.com/n2vein3) is pony town's **Sorrow** (Grace).ᐟ
 
 ${\color{#BF2A24}಄}$ [nerdyflowx](https://github.com/nerdyflowx) is pony town's **Tweek Tweak** (South Park).ᐟ
+
+${\color{#BF2A24}಄}$ [NosferatuNatis](https://github.com/NosferatuNatis) is pony town's **Lightning Farron** (Final Fantasy XIII).ᐟ
 
 ${\color{#BF2A24}಄}$ [On-the-Heights](https://github.com/On-the-Heights) is pony town's **Waxwell**.ᐟ
 
