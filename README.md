@@ -352,6 +352,8 @@ ${\color{#BF2A24}಄}$ [MYlastgoodby3](https://github.com/MYlastgoodby3) is pony
 
 ${\color{#BF2A24}಄}$ [moe-est](https://github.com/moe-est) is pony town's **Gourdy Holloway** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [martyfaa](https://github.com/martyfaa) is pony town's **Coil** (Phighting).ᐟ
+
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
 ${\color{#BF2A24}಄}$ [nnyanruto](https://github.com/nnyanruto) is pony town's **Naruto Uzumaki**.ᐟ
