@@ -48,7 +48,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Awesome\ Sauces:}$ [dearvo idstar](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards) ⸝ [princezammies](https://github.com/princezammies) ⸝ [vladzej](https://github.com/vladzej)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](https://github.com/heartofhope) ⸝ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) ⸝ [Chemicalshot](https://github.com/Chemicalshot) ⸝ [puppyfes](https://github.com/PUPPYFES) ⸝ [rosesnchampagne](https://github.com/rosesnchampagne) ⸝ [HXTERICRANZZ](https://github.com/HXTERICRANZZ)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](https://github.com/heartofhope) ⸝ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) ⸝ [Chemicalshot](https://github.com/Chemicalshot) ⸝ [puppyfes](https://github.com/PUPPYFES) ⸝ [rosesnchampagne](https://github.com/rosesnchampagne) ⸝ [HXTERICRANZZ](https://github.com/HXTERICRANZZ) ⸝ [Fufuyio1206](https://github.com/Fufuyio1206)
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Cutiest\ Ponies:}$ [sl4shingutz](https://github.com/sl4shingutz) ⸝ [pupfies](https://github.com/pupfies) ⸝ [constrz](https://github.com/constrz) ⸝ [V0RTlGERN](https://github.com/V0RTlGERN) ⸝ [ashulynnx](https://github.com/ashulynnx) ⸝ [LAVIEDOTOK](https://github.com/LAVIEDOTOK) ⸝ [lonesomestreet](https://github.com/lonesomestreet) ⸝ [MangoestMango](https://github.com/MangoestMango)
 
@@ -402,6 +402,8 @@ ${\color{#BF2A24}಄}$ [nerdyflowx](https://github.com/nerdyflowx) is pony town'
 
 ${\color{#BF2A24}಄}$ [NosferatuNatis](https://github.com/NosferatuNatis) is pony town's **Lightning Farron** (Final Fantasy XIII).ᐟ
 
+${\color{#BF2A24}಄}$ [N4dthoryx](https://github.com/N4dthoryx) is pony town's **Quakitus** (Bliss SMP).ᐟ
+
 ${\color{#BF2A24}಄}$ [On-the-Heights](https://github.com/On-the-Heights) is pony town's **Waxwell**.ᐟ
 
 ${\color{#BF2A24}಄}$ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) is pony town's **GroxMC** (MCYT).ᐟ
@@ -635,6 +637,8 @@ ${\color{#BF2A24}಄}$ [yurinpd](https://github.com/yurinpd) is pony town's **Sa
 ${\color{#BF2A24}಄}$ [yaoikat](https://github.com/yaoikat) is pony town's **Armand** (The Vampire Chronicles).ᐟ
 
 ${\color{#BF2A24}಄}$ [yunilaili](https://github.com/yunilaili) is pony town's **Xeladrag** (The Void Cult Roblox).ᐟ
+
+${\color{#BF2A24}಄}$ [yaoiautism](https://github.com/yaoiautism) is pony town's **Kane204** (Vanishing Of Kane204 ARG).ᐟ
 
 ${\color{#BF2A24}಄}$ [zydr4t3](https://github.com/zydr4t3) is pony town's **Dan Mandel** (Dan VS.).ᐟ
 
