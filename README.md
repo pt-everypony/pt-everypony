@@ -128,6 +128,8 @@ ${\color{#BF2A24}಄}$ [BadTimesWithScar](https://github.com/BadTimesWithScar) i
 
 ${\color{#BF2A24}಄}$ [B-e-e-d-z](https://github.com/B-e-e-d-z) is pony town's **Lucy Steel** (JBA: Steel Ball Run).ᐟ
 
+${\color{#BF2A24}಄}$ [B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) is pony town's **Manjiro** (Tokyo Revengers).ᐟ
+
 ${\color{#BF2A24}಄}$ [Chemicalshot](https://github.com/Chemicalshot) is pony town's **Wemmbu**.ᐟ
 
 ${\color{#BF2A24}಄}$ [cashreggister](https://github.com/cashreggister) is pony town's **Goomy** (Pokémon).ᐟ
@@ -448,6 +450,10 @@ ${\color{#BF2A24}಄}$ [pebbledays](https://github.com/pebbledays) is pony town'
 
 ${\color{#BF2A24}಄}$ [popfetti](https://github.com/popfetti) is pony town's **Poppy** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [PrincipalityofSealand](https://github.com/PrincipalityofSealand) is pony town's **Sealand** (Hetalia).ᐟ
+
+${\color{#BF2A24}಄}$ [phiIemon](https://github.com/phiIemon) is pony town's **Johnny Joestar** (JBA: Steel Ball Run).ᐟ
+
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
 ${\color{#BF2A24}಄}$ [RE0-MIKAGE](https://github.com/RE0-MIKAGE) is pony town's **Reo Mikage**.ᐟ
@@ -709,6 +715,8 @@ ${\color{#689031}಄}$ [flaskofvodka](https://github.com/flaskofvodka) fictkin/h
 
 ${\color{#689031}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) fictkin/heavykins's **Finn The Fishbowl** (Dandy's World).ᐟ
 
+${\color{#689031}಄}$ [fragileflaw](https://github.com/fragileflaw) fictkin/heavykins's **Sebastian** (Stardew Valley).ᐟ
+
 ${\color{#689031}಄}$ [god-of-stories](https://github.com/god-of-stories) fictkin/heavykins's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#689031}಄}$ [Gatita-here](https://github.com/Gatita-here) fictkin/heavykins's **GroxMC** (MCYT).ᐟ
@@ -753,6 +761,8 @@ ${\color{#689031}಄}$ [princezammies](https://github.com/princezammies) fictkin
 
 ${\color{#689031}಄}$ [PinkiePieExplosion](https://github.com/PinkiePieExplosion) fictkin/heavykins's **Fez**.ᐟ
 
+${\color{#689031}಄}$ [PrincipalityofSealand](https://github.com/PrincipalityofSealand) fictkin/heavykins's **Sealand** (Hetalia).ᐟ
+
 ${\color{#689031}಄}$ [RE0-MIKAGE](https://github.com/RE0-MIKAGE) fictkin/heavykins's **Reo Mikage**.ᐟ
 
 ${\color{#689031}಄}$ [rickgriimes](https://github.com/rickgriimes) fictkin/heavykins's **Q!Cellbit** (QSMP 1).ᐟ
@@ -792,6 +802,8 @@ ${\color{#689031}಄}$ [wifiesh](https://github.com/wifiesh) fictkin/heavykins's
 ${\color{#689031}಄}$ [witheringpetals](https://github.com/witheringpetals) fictkin/heavykins's **Azurewrath**.ᐟ
 
 ${\color{#689031}಄}$ [XNPXO](https://github.com/XNPXO) fictkin/heavykins's **Pantalone** (Genshin Impact).ᐟ
+
+${\color{#689031}಄}$ [Xingqiukisser](https://github.com/Xingqiukisser) fictkin/heavykins's **Xingqiu** (Genshin Impact).ᐟ
 
 ${\color{#689031}಄}$ [z4warud0](https://github.com/z4warud0) fictkin/heavykins's **Josuke Higashikata** (JJBA).ᐟ
 
@@ -878,6 +890,8 @@ ${\color{#CC9543}಄}$ [sicklyrose](https://github.com/sicklyrose) is **Byakuya 
 
 ${\color{#CC9543}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is **Tim Wright's** yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [scythe-phightingl0ver](https://github.com/scythe-phightingl0ver) is **Scythe's** (Phighting) Voidsharing yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [ThosePizz4s](https://github.com/ThosePizz4s) is **Apart's** (Sakamoto Days) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [VAMPIRE-SPAWN](https://github.com/VAMPIRE-SPAWN) is **Astarion's** (Baldurs Gate 3) yumeshipper.ᐟ
@@ -942,6 +956,8 @@ ${\color{#FF3060}಄}$ [rydenyuri](https://github.com/rydenyuri) N.1 **Rydens** 
 
 ${\color{#FF3060}಄}$ [rosesnchampagne](https://github.com/rosesnchampagne) N.1 **Amasai** shipper.ᐟ
 
+${\color{#FF3060}಄}$ [rockeetblixer](https://github.com/rockeetblixer) N.1 **Astrobiology** (BFDI) shipper.ᐟ
+
 ${\color{#FF3060}಄}$ [ScarletWeatherRhapsody](https://github.com/ScarletWeatherRhapsody) N.1 **creamcola** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzianz) N.1 **Moonshell** shipper.ᐟ
@@ -953,6 +969,8 @@ ${\color{#FF3060}಄}$ [soapgaz](https://github.com/soapgaz) N.1 **soapgaz** (CO
 ${\color{#FF3060}಄}$ [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) N.1 **Moonberry** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
+
+${\color{#FF3060}಄}$ [vladzej](https://github.com/vladzej) N.1 **Vladzej** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [xxjardxgalf-yaoi69xx](https://github.com/xxjardxgalf-yaoi69xx) N.1 **Colashop** shipper.ᐟ
 
@@ -975,6 +993,8 @@ $${\color{#87896A}+\ you\ can\ put\ the\ duo's\ name\ instead\ of\ the\ characte
 </details>
 
 ${\color{#00B47E}಄}$ [amechanirl](https://github.com/amechanirl) & [erIkonig](https://github.com/erIkonig) as pony town's **Nursefather & Apprentice Respectively** (Limbus Company) duo.ᐟ
+
+${\color{#00B47E}಄}$ [B00SF3R](https://github.com/B00SF3R) & [Juniiiiii](https://github.com/Juniiiiii) as pony town's **Inversion** (Boosfer & Wemmbu UUSMP) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [CloveredFields](https://github.com/Cloveredfields) & [MaceGrounds](https://github.com/MaceGrounds) as pony town's **odyssey** (UUSMP) duo.ᐟ
 
@@ -1037,6 +1057,8 @@ ${\color{#00B47E}಄}$ [T0R4X](https://github.com/T0R4X) & [Noctiluvancy](https:
 ${\color{#00B47E}಄}$ [TheLongLongHoliday](https://github.com/TheLongLongHoliday) & [soukeyeeee](https://github.com/soukeyeeee) as pony town's **Ruikasa** QPR couple.ᐟ
 
 ${\color{#00B47E}಄}$ [voidpup](https://github.com/voidpup) & [0SEVN7](https://github.com/0SEVN7) as pony town's **Noli & 007n7** (Roblox/Forsaken) couple.ᐟ
+
+${\color{#00B47E}಄}$ [WICKEDPUP](https://github.com/WICKEDPUP) & [hauntwick](https://github.com/hauntwick) as pony town's **Flameknight** (Dandy's World) couple.ᐟ
 
 ${\color{#00B47E}಄}$ [yaoiadhd](https://github.com/yaoiadhd) & [yaoiautism](https://github.com/yaoiautism) as pony town's **Phainon & Mydei** (Honkai Star Rail) couple.ᐟ
 
