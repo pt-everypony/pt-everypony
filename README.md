@@ -384,8 +384,6 @@ ${\color{#BF2A24}಄}$ [nnyanruto](https://github.com/nnyanruto) is pony town's 
 
 ${\color{#BF2A24}಄}$ [naturalharmoniaa](https://github.com/naturalharmoniaa) is pony town's **Natural Harmonia Gropius** (Pokémon).ᐟ
 
-${\color{#BF2A24}಄}$ [NikaMokochi](https://github.com/NikaMokochi) is pony town's **Pizza Guy** (Pizza Game Beta).ᐟ
-
 ${\color{#BF2A24}಄}$ [Nadd-nadd](https://github.com/Nadd-nadd) is pony town's **Katsuki Bakugo** (MHA).ᐟ
 
 ${\color{#BF2A24}಄}$ [null-leader](https://github.com/null-leader) is pony town's **Loppezz** (MCYT).ᐟ
@@ -479,6 +477,8 @@ ${\color{#BF2A24}಄}$ [r0wlys](https://github.com/r0wlys) is pony town's **Link
 ${\color{#BF2A24}಄}$ [rosesnchampagne](https://github.com/rosesnchampagne) is pony town's **Rantaro Amami** (Danganronpa).ᐟ
 
 ${\color{#BF2A24}಄}$ [R0DRICK-HEFFLEY](https://github.com/R0DRICK-HEFFLEY) is pony town's **Rafael Camara** (F1).ᐟ
+
+${\color{#BF2A24}಄}$ [R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R) is pony town's **Pizza Guy** (Pizza Game Beta).ᐟ
 
 ${\color{#BF2A24}಄}$ [SillyRynz](https://github.com/SillyRynz) is pony town's **Red Velvet Cookie** (CRK).ᐟ
 
