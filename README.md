@@ -346,6 +346,8 @@ ${\color{#BF2A24}಄}$ [lacette](https://github.com/lacette) is pony town's **Mi
 
 ${\color{#BF2A24}಄}$ [LaffyTaffy-0](https://github.com/LaffyTaffy-0) is pony town's **Wifies** (Minecraft: The Search For The Leviathan ARG).ᐟ
 
+${\color{#BF2A24}಄}$ [lamanchacarnival](https://github.com/lamanchacarnival) is pony town's **Hanako** (Toilet Bound Hanako-Kun).ᐟ
+
 ${\color{#BF2A24}಄}$ [MASTEROFMETAL](https://github.com/MASTEROFMETAL) is pony town's **Draco** (Brawl Stars).ᐟ
 
 ${\color{#BF2A24}಄}$ [MaceGrounds](https://github.com/MaceGrounds) is pony town's **Parrotx2**.ᐟ
@@ -626,6 +628,8 @@ ${\color{#BF2A24}಄}$ [WhenTheSUNdreams](https://github.com/WhenTheSUNdreams) i
 
 ${\color{#BF2A24}಄}$ [WanderersWife](https://github.com/WanderersWife) is pony town's **Scaramouche** (Genshin Impact).ᐟ
 
+${\color{#BF2A24}಄}$ [wickedpup](https://github.com/wickedpup) is pony town's **Coal Snowy Rescue** (Dandy's World).ᐟ
+
 ${\color{#BF2A24}಄}$ [xxjardxgalf-yaoi69xx](https://github.com/xxjardxgalf-yaoi69xx) is pony town's **Jard** (Evade).ᐟ
 
 ${\color{#BF2A24}಄}$ [XNPXO](https://github.com/XNPXO) is pony town's **Pantalone** (Genshin Impact).ᐟ
@@ -800,6 +804,8 @@ ${\color{#689031}಄}$ [voidpup](https://github.com/voidpup) fictkin/heavykins's
 ${\color{#689031}಄}$ [wifiesh](https://github.com/wifiesh) fictkin/heavykins's **Wifies**.ᐟ
 
 ${\color{#689031}಄}$ [witheringpetals](https://github.com/witheringpetals) fictkin/heavykins's **Azurewrath**.ᐟ
+
+${\color{#689031}಄}$ [wickedpup](https://github.com/wickedpup) fictkin/heavykins's **Waxwells** (Dandy's World).ᐟ
 
 ${\color{#689031}಄}$ [XNPXO](https://github.com/XNPXO) fictkin/heavykins's **Pantalone** (Genshin Impact).ᐟ
 
