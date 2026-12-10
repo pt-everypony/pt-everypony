@@ -608,8 +608,6 @@ ${\color{#BF2A24}಄}$ [TheDelilahKeen](https://github.com/TheDelilahKeen) is po
 
 ${\color{#BF2A24}಄}$ [TeaReverie](https://github.com/TeaReverie) is pony town's **Rafayel** (Love And Deepspace).ᐟ
 
-${\color{#BF2A24}಄}$ [TimothyMcNaughton](https://github.com/TimothyMcNaughton) is pony town's **Timothy McNaughton** (Kevin Spencer).ᐟ
-
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
 ${\color{#BF2A24}಄}$ [US3R-N4M317](https://github.com/US3R-N4M317) is pony town's **Wirt** (Over The Garden Wall).ᐟ
