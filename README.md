@@ -52,7 +52,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Cutiest\ Ponies:}$ [sl4shingutz](https://github.com/sl4shingutz) ⸝ [pupfies](https://github.com/pupfies) ⸝ [constrz](https://github.com/constrz) ⸝ [V0RTlGERN](https://github.com/V0RTlGERN) ⸝ [ashulynnx](https://github.com/ashulynnx) ⸝ [LAVIEDOTOK](https://github.com/LAVIEDOTOK) ⸝ [lonesomestreet](https://github.com/lonesomestreet) ⸝ [MangoestMango](https://github.com/MangoestMango) ⸝ [Iostsorrows](https://github.com/Iostsorrows)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Cuddle\ Bug:}$ [Epaxialfx](https://github.com/Epaxialfx) ⸝ [dr-vanta](https://github.com/dr-vanta) ⸝ [livingforest](https://github.com/livingforest) ⸝ [KNIFERRIFIC](https://github.com/KNIFERRIFIC) ⸝ [xoxo1ia](https://github.com/xoxo1ia) ⸝ [artfufu](https://github.com/artfufu)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Cuddle\ Bug:}$ [Epaxialfx](https://github.com/Epaxialfx) ⸝ [dr-vanta](https://github.com/dr-vanta) ⸝ [livingforest](https://github.com/livingforest) ⸝ [KNIFERRIFIC](https://github.com/KNIFERRIFIC) ⸝ [xoxo1ia](https://github.com/xoxo1ia) ⸝ [artfufu](https://github.com/artfufu) ⸝ [wickedpup](https://github.com/wickedpup)
 
   <div align="right">
 
@@ -225,6 +225,8 @@ ${\color{#BF2A24}಄}$ [elli0tthec00ll](https://github.com/elli0tthec00ll) is po
 ${\color{#BF2A24}಄}$ [erIkonig](https://github.com/erIkonig) is pony town's **Heathcliff**.ᐟ
 
 ${\color{#BF2A24}಄}$ [enkandikka](https://github.com/enkandikka) is pony town's **Jack Twist** (Brokeback Mountain).ᐟ
+
+${\color{#BF2A24}಄}$ [ERIC-T-CARTMAN](https://github.com/ERIC-T-CARTMAN) is pony town's **Eric Cartman** (South Park).ᐟ
 
 ${\color{#BF2A24}಄}$ [fukounagirl](https://github.com/fukounagirl) is pony town's **Kaveh** (Genshin Impact).ᐟ
 
