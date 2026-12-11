@@ -454,8 +454,6 @@ ${\color{#BF2A24}಄}$ [PolishDrBirkin](https://github.com/PolishDrBirkin) is po
 
 ${\color{#BF2A24}಄}$ [pebbledays](https://github.com/pebbledays) is pony town's **Pebble** (Dandy's World).ᐟ
 
-${\color{#BF2A24}಄}$ [popfetti](https://github.com/popfetti) is pony town's **Poppy** (Dandy's World).ᐟ
-
 ${\color{#BF2A24}಄}$ [PrincipalityofSealand](https://github.com/PrincipalityofSealand) is pony town's **Sealand** (Hetalia).ᐟ
 
 ${\color{#BF2A24}಄}$ [phiIemon](https://github.com/phiIemon) is pony town's **Johnny Joestar** (JBA: Steel Ball Run).ᐟ
@@ -967,8 +965,6 @@ ${\color{#FF3060}಄}$ [ThePuppetsHouse](https://github.com/ThePuppetsHouse) N.1
 ${\color{#FF3060}಄}$ [Pixel8tedfaygo](https://github.com/Pixel8tedfaygo) N.1 **Erigam** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [PPolarity](https://github.com/PPolarity) N.1 **Suzalulu** shipper.ᐟ
-
-${\color{#FF3060}಄}$ [popfetti](https://github.com/popfetti) N.1 **Yatta x Poppy** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [r0ttendeer](https://github.com/r0ttendeer) N.1 **Simosh** shipper.ᐟ
 
