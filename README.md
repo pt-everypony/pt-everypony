@@ -914,6 +914,8 @@ ${\color{#CC9543}಄}$ [velvettoru](https://github.com/velvettoru) is **Satoru G
 
 ${\color{#CC9543}಄}$ [witheringpetals](https://github.com/witheringpetals) is hyper-sharing **Two Time's** yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [wikiliusdarling](https://github.com/wikiliusdarling) is **Wikilius's** yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [z4warud0](https://github.com/z4warud0) is **Josuke Higashikata's** (JJBA) yumeshipper.ᐟ
 
 ![](https://files.catbox.moe/iagaj1.png)
@@ -985,6 +987,8 @@ ${\color{#FF3060}಄}$ [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) N
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [vladzej](https://github.com/vladzej) N.1 **Vladzej** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [wikiliusdarling](https://github.com/wikiliusdarling) N.1 **Skateshot** (Phighting) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [xxjardxgalf-yaoi69xx](https://github.com/xxjardxgalf-yaoi69xx) N.1 **Colashop** shipper.ᐟ
 
