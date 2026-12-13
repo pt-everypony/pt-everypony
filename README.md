@@ -178,6 +178,8 @@ ${\color{#BF2A24}಄}$ [camrynrapidd](https://github.com/camrynrapidd) is pony t
 
 ${\color{#BF2A24}಄}$ [ChanceInMyBed](https://github.com/ChanceInMyBed) is pony town's **Scout/Jeremy** (TF2).ᐟ
 
+${\color{#BF2A24}಄}$ [cowboymountain](https://github.com/cowboymountain) is pony town's **Benny Lafitte** (Supernatural).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
@@ -256,6 +258,8 @@ ${\color{#BF2A24}಄}$ [faintangel](https://github.com/faintangel) is pony town'
 
 ${\color{#BF2A24}಄}$ [frankieroirl](https://github.com/frankieroirl) is pony town's **Frank Iero** (MCR).ᐟ
 
+${\color{#BF2A24}಄}$ [FEMTANYLX](https://github.com/FEMTANYLX) is pony town's **Lola** (Brawl Stars).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
@@ -298,6 +302,8 @@ ${\color{#BF2A24}಄}$ [Hey1tzAtlas](https://github.com/Hey1tzAtlas) is pony tow
 
 ${\color{#BF2A24}಄}$ [hauntwick](https://github.com/hauntwick) is pony town's **Soulvester** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [Hetm0ngi](https://github.com/Hetm0ngi) is pony town's **Lynette** (Genshin Impact).ᐟ
+
 ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town's **Itrapped** .ᐟ
 
 ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourhand) is pony town's **James Madison**.ᐟ
@@ -309,6 +315,10 @@ ${\color{#BF2A24}಄}$ [ivokltz](https://github.com/ivokltz) is pony town's **To
 ${\color{#BF2A24}಄}$ [izuku4life](https://github.com/izuku4life) is pony town's **Izuku Midoriya** (MHA).ᐟ
 
 ${\color{#BF2A24}಄}$ [itazura-tenshi](https://github.com/itazura-tenshi) is pony town's **Diego Brando** (JBA: Steel Ball Run).ᐟ
+
+${\color{#BF2A24}಄}$ [icouldbejohnlennon](https://github.com/icouldbejohnlennon) is pony town's **John Lennon**.ᐟ
+
+${\color{#BF2A24}಄}$ [IMLITERALLYNARANCIA](https://github.com/IMLITERALLYNARANCIA) is pony town's **Narancia Ghirga** (JBA).ᐟ
 
 ${\color{#BF2A24}಄}$ [Jeverus](https://github.com/Jeverus) is pony town's **Slasher** (Forsaken).ᐟ
 
@@ -567,6 +577,8 @@ ${\color{#BF2A24}಄}$ [SIGMATHEGOAT](https://github.com/SIGMATHEGOAT) is pony t
 ${\color{#BF2A24}಄}$ [snowyrescue](https://github.com/snowyrescue) is pony town's **Coal** (Dandy's World).ᐟ
 
 ${\color{#BF2A24}಄}$ [softtoyshark](https://github.com/softtoyshark) is pony town's **Harvey Dent/Two Face** (DC).ᐟ
+
+${\color{#BF2A24}಄}$ [siIenthiII](https://github.com/siIenthiII) is pony town's **Mallorina** (Roblox Myth).ᐟ
 
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
