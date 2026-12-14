@@ -134,6 +134,8 @@ ${\color{#BF2A24}಄}$ [B-e-e-d-z](https://github.com/B-e-e-d-z) is pony town's 
 
 ${\color{#BF2A24}಄}$ [B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) is pony town's **Manjiro** (Tokyo Revengers).ᐟ
 
+${\color{#BF2A24}಄}$ [butchvesto](https://github.com/butchvesto) is pony town's **Spamton** (Deltarune).ᐟ
+
 ${\color{#BF2A24}಄}$ [Chemicalshot](https://github.com/Chemicalshot) is pony town's **Wemmbu**.ᐟ
 
 ${\color{#BF2A24}಄}$ [cashreggister](https://github.com/cashreggister) is pony town's **Goomy** (Pokémon).ᐟ
@@ -626,6 +628,8 @@ ${\color{#BF2A24}಄}$ [TheDelilahKeen](https://github.com/TheDelilahKeen) is po
 
 ${\color{#BF2A24}಄}$ [TeaReverie](https://github.com/TeaReverie) is pony town's **Rafayel** (Love And Deepspace).ᐟ
 
+${\color{#BF2A24}಄}$ [T-wenty-four](https://github.com/T-wenty-four) is pony town's **FroggyDudeMC** (MCYT).ᐟ
+
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
 ${\color{#BF2A24}಄}$ [US3R-N4M317](https://github.com/US3R-N4M317) is pony town's **Wirt** (Over The Garden Wall).ᐟ
@@ -756,6 +760,8 @@ ${\color{#689031}಄}$ [hauntedarchives](https://github.com/hauntedarchives) fic
 ${\color{#689031}಄}$ [Heart0fGold](https://github.com/Heart0fGold) fictkin/heavykins's **Ethan** (Pokémon).ᐟ
 
 ${\color{#689031}಄}$ [itrap-2245](https://github.com/itrap-2245) fictkin/heavykins's **Itrapped**.ᐟ
+
+${\color{#689031}಄}$ [lvy-Painty](https://github.com/lvy-Painty) fictkin/heavykins's **Fan** (Inanimate Insanity).ᐟ
 
 ${\color{#689031}಄}$ [Jeverus](https://github.com/Jeverus) fictkin/heavykins's **Slasher** (Forsaken).ᐟ
 
