@@ -652,6 +652,8 @@ ${\color{#BF2A24}಄}$ [victimtwo](https://github.com/victimtwo) is pony town's 
 
 ${\color{#BF2A24}಄}$ [VERDlCT](https://github.com/VERDlCT) is pony town's **Mr Wpnz** (Calling All Villains/SMG4).ᐟ
 
+${\color{#BF2A24}಄}$ [valden-edgar](https://github.com/valden-edgar) is pony town's **Edgar Valden** (Identity V).ᐟ
+
 ${\color{#BF2A24}಄}$ [wonderdream404](https://github.com/wonderdream404) is pony town's **Yveltal** (Pokémon).ᐟ
 
 ${\color{#BF2A24}಄}$ [WhenTheSUNdreams](https://github.com/WhenTheSUNdreams) is pony town's **Gebura** (Project Moon).ᐟ
@@ -988,8 +990,6 @@ ${\color{#FF3060}಄}$ [MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R) N.1
 
 ${\color{#FF3060}಄}$ [nxvocaine](https://github.com/nxvocaine) N.1 **Kiribaku** shipper.ᐟ
 
-${\color{#FF3060}಄}$ [ThePuppetsHouse](https://github.com/ThePuppetsHouse) N.1 **Sebskully** shipper.ᐟ
-
 ${\color{#FF3060}಄}$ [Pixel8tedfaygo](https://github.com/Pixel8tedfaygo) N.1 **Erigam** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [PPolarity](https://github.com/PPolarity) N.1 **Suzalulu** shipper.ᐟ
@@ -1011,6 +1011,10 @@ ${\color{#FF3060}಄}$ [soapgaz](https://github.com/soapgaz) N.1 **soapgaz** (CO
 ${\color{#FF3060}಄}$ [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) N.1 **Moonberry** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
+
+${\color{#FF3060}಄}$ [ThePuppetsHouse](https://github.com/ThePuppetsHouse) N.1 **Sebskully** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed) N.1 **Poisonwine** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [vladzej](https://github.com/vladzej) N.1 **Vladzej** shipper.ᐟ
 
