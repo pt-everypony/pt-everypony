@@ -346,6 +346,8 @@ ${\color{#BF2A24}಄}$ [kazutorawr](https://github.com/kazutorawr) is pony town'
 
 ${\color{#BF2A24}಄}$ [kazumiofdaphnes](https://github.com/kazumiofdaphnes) is pony town's **Fyodor Dostoevsky** (BSD).ᐟ
 
+${\color{#BF2A24}಄}$ [kittydummy](https://github.com/kittydummy) is pony town's **Dummy** (GASA4).ᐟ
+
 ${\color{#BF2A24}಄}$ [Liquidsmooth](https://github.com/Iiquidsmooth) is pony town's **Eggchan**.ᐟ
 
 ${\color{#BF2A24}಄}$ [lcorp-wingfounder](https://github.com/lcorp-wingfounder) is pony town's **Ayin** (Lobotomy Corporation).ᐟ
