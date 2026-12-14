@@ -110,6 +110,8 @@ ${\color{#BF2A24}಄}$ [angeldearest](https://github.com/angeldearest) is pony t
 
 ${\color{#BF2A24}಄}$ [aftercigarettes](https://github.com/aftercigarettes) is pony town's **Rantaro Amami** (Danganronpa).ᐟ
 
+${\color{#BF2A24}಄}$ [aran-yun](https://github.com/aran-yun) is pony town's **Aran Yun**  (Where The Two Flowers Meet).ᐟ
+
 ${\color{#BF2A24}಄}$ [Bigguykoi](https://github.com/BIGGUYKOI) is pony town's **Tony Stark** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [blindidolworship](https://github.com/blindidolworship) is pony town's **Wallter Brickstone** (Regretevator).ᐟ
