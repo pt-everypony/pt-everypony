@@ -1010,6 +1010,8 @@ ${\color{#FF3060}಄}$ [soapgaz](https://github.com/soapgaz) N.1 **soapgaz** (CO
 
 ${\color{#FF3060}಄}$ [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) N.1 **Moonberry** shipper.ᐟ
 
+${\color{#FF3060}಄}$ [silly-woka](https://github.com/silly-woka) N.1 **Travdev** shipper.ᐟ
+
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [ThePuppetsHouse](https://github.com/ThePuppetsHouse) N.1 **Sebskully** shipper.ᐟ
@@ -1103,6 +1105,8 @@ ${\color{#00B47E}಄}$ [turntechDoghead](https://github.com/turntechDoghead) & [
 ${\color{#00B47E}಄}$ [T0R4X](https://github.com/T0R4X) & [Noctiluvancy](https://github.com/Noctiluvancy) as pony town's **Heavymedic** (TF2) couple.ᐟ
 
 ${\color{#00B47E}಄}$ [TheLongLongHoliday](https://github.com/TheLongLongHoliday) & [soukeyeeee](https://github.com/soukeyeeee) as pony town's **Ruikasa** QPR couple.ᐟ
+
+${\color{#00B47E}಄}$ [Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed) & [BIPH3NYL](https://github.com/BIPH3NYL) as pony town's **Lila & Jaune** duo.ᐟ
 
 ${\color{#00B47E}಄}$ [voidpup](https://github.com/voidpup) & [0SEVN7](https://github.com/0SEVN7) as pony town's **Noli & 007n7** (Roblox/Forsaken) couple.ᐟ
 
