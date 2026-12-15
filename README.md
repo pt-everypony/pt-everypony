@@ -588,6 +588,10 @@ ${\color{#BF2A24}಄}$ [softtoyshark](https://github.com/softtoyshark) is pony t
 
 ${\color{#BF2A24}಄}$ [siIenthiII](https://github.com/siIenthiII) is pony town's **Mallorina** (Roblox Myth).ᐟ
 
+${\color{#BF2A24}಄}$ [slimeciclee](https://github.com/slimeciclee) is pony town's **Slimecicle**.ᐟ
+
+${\color{#BF2A24}಄}$ [s1llyk1ttyb0y](https://github.com/s1llyk1ttyb0y) is pony town's **Ojiro** (MHA).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -715,6 +719,8 @@ ${\color{#689031}಄}$ [AppleBurst](https://github.com/AppleBurst) fictkin/heavy
 
 ${\color{#689031}಄}$ [amechanirl](https://github.com/amechanirl) fictkin/heavykins's **Ame-chan/Kangel** (Needy Streamer Overload).ᐟ
 
+${\color{#689031}಄}$ [A-ReGect](https://github.com/A-ReGect) fictkin/heavykins's **Merri** (SIGIL).ᐟ
+
 ${\color{#689031}಄}$ [BluuJayymes](https://github.com/BluuJayymes) fictkin/heavykins's **Leon Kennedy** (Resident evil).ᐟ
 
 ${\color{#689031}಄}$ [B00SF3R](https://github.com/B00SF3R) fictkin/heavykins's **Boosfer** (MCYT).ᐟ
@@ -834,6 +840,8 @@ ${\color{#689031}಄}$ [vraxyn](https://github.com/vraxyn) fictkin/heavykins's *
 ${\color{#689031}಄}$ [velvettoru](https://github.com/velvettoru) fictkin/heavykins's **Manjiro Sano** (Tokyo Revengers).ᐟ
 
 ${\color{#689031}಄}$ [voidpup](https://github.com/voidpup) fictkin/heavykins's **Noli** (Roblox/Forsaken).ᐟ
+
+${\color{#689031}಄}$ [v0xtekz](https://github.com/v0xtekz) fictkin/heavykins's **Amity Blight** (The Owl House).ᐟ
 
 ${\color{#689031}಄}$ [wifiesh](https://github.com/wifiesh) fictkin/heavykins's **Wifies**.ᐟ
 
@@ -967,6 +975,8 @@ ${\color{#FF3060}಄}$ [aftercigarettes](https://github.com/aftercigarettes) N.1
 ${\color{#FF3060}಄}$ [dandypilled](https://github.com/dandypilled) N.1 **flowerberry** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [dyletiming](https://github.com/dyletiming) N.1 **Timeknight/soulvester x dyle** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [elolovesclownzy](https://github.com/elolovesclownzy) N.1 **Clownzy** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [infextion](https://github.com/infextion) N.1 **weskri** (Albert Wesker x Chris Redfield From Resident Evil) shipper.ᐟ
 
