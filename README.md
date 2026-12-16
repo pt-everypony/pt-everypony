@@ -306,6 +306,8 @@ ${\color{#BF2A24}಄}$ [hauntwick](https://github.com/hauntwick) is pony town's 
 
 ${\color{#BF2A24}಄}$ [Hetm0ngi](https://github.com/Hetm0ngi) is pony town's **Lynette** (Genshin Impact).ᐟ
 
+${\color{#BF2A24}಄}$ [hyp3rdeath](https://github.com/hyp3rdeath) is pony town's **Doey** (Poppy Playtime).ᐟ
+
 ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town's **Itrapped** .ᐟ
 
 ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourhand) is pony town's **James Madison**.ᐟ
@@ -367,6 +369,8 @@ ${\color{#BF2A24}಄}$ [lacette](https://github.com/lacette) is pony town's **Mi
 ${\color{#BF2A24}಄}$ [LaffyTaffy-0](https://github.com/LaffyTaffy-0) is pony town's **Wifies** (Minecraft: The Search For The Leviathan ARG).ᐟ
 
 ${\color{#BF2A24}಄}$ [lamanchacarnival](https://github.com/lamanchacarnival) is pony town's **Hanako** (Toilet Bound Hanako-Kun).ᐟ
+
+${\color{#BF2A24}಄}$ [loyalobsession](https://github.com/loyalobsession) is pony town's **Pompompurin** (Sanrio).ᐟ
 
 ${\color{#BF2A24}಄}$ [MASTEROFMETAL](https://github.com/MASTEROFMETAL) is pony town's **Draco** (Brawl Stars).ᐟ
 
