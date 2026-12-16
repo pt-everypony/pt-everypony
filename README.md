@@ -46,7 +46,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Common\ Docks\ Dweller:}$ [teufeI](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Awesome\ Sauces:}$ [dearvo idstar](https://github.com/dearvoidstar) ⸝ [wifiesh](https://github.com/wifiesh) ⸝ [spam-tune](https://github.com/spam-tune) ⸝ [andreslopper](https://github.com/andreslopper) ⸝ [Ghxzt13](https://github.com/Ghxzt13) ⸝ [Jollysoup](https://github.com/Jollysoup)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards) ⸝ [princezammies](https://github.com/princezammies) ⸝ [vladzej](https://github.com/vladzej) ⸝ [ChanceInMyBed](https://github.com/ChanceInMyBed)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Github:}$ [KayleighJudas](https://github.com/KayleighJudas) ⸝ [fukounagirl](https://github.com/fukounagirl) ⸝ [ch3shyre](https://github.com/ch3shyre) ⸝ [BadlyAddicted](https://github.com/BadlyAddicted) ⸝ [final-delivery](https://github.com/final-delivery) ⸝ [itadork](https://github.com/itadork) ⸝ [hood-net](https://github.com/hood-net) ⸝ [yvoisen](https://github.com/yvoisen) ⸝ [5metersapart](https://github.com/5metersapart) ⸝ [sketchyremorse](https://github.com/sketchyremorse) ⸝ [buncest](https://github.com/buncest) ⸝ [haiimarkcards](https://github.com/haiimarkcards) ⸝ [juhnbaek](https://github.com/juhnbaek) ⸝ [vladzej](https://github.com/vladzej) ⸝ [ChanceInMyBed](https://github.com/ChanceInMyBed)
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](https://github.com/heartofhope) ⸝ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) ⸝ [Chemicalshot](https://github.com/Chemicalshot) ⸝ [puppyfes](https://github.com/PUPPYFES) ⸝ [aftercigarettes](https://github.com/aftercigarettes) ⸝ [HXTERICRANZZ](https://github.com/HXTERICRANZZ) ⸝ [Fufuyio1206](https://github.com/Fufuyio1206)
 
@@ -259,8 +259,6 @@ ${\color{#BF2A24}಄}$ [farronhart](https://github.com/farronhart) is pony town'
 ${\color{#BF2A24}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) is pony town's **Finn The Fishbowl** (Dandy's World).ᐟ
 
 ${\color{#BF2A24}಄}$ [faintangel](https://github.com/faintangel) is pony town's **Joey Jordison** (Slipknot Band).ᐟ
-
-${\color{#BF2A24}಄}$ [frankieroirl](https://github.com/frankieroirl) is pony town's **Frank Iero** (MCR).ᐟ
 
 ${\color{#BF2A24}಄}$ [FEMTANYLX](https://github.com/FEMTANYLX) is pony town's **Lola** (Brawl Stars).ᐟ
 
