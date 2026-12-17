@@ -1064,6 +1064,8 @@ ${\color{#00B47E}಄}$ [amechanirl](https://github.com/amechanirl) & [erIkonig](
 
 ${\color{#00B47E}಄}$ [B00SF3R](https://github.com/B00SF3R) & [Juniiiiii](https://github.com/Juniiiiii) as pony town's **Inversion** (Boosfer & Wemmbu UUSMP) duo.ᐟ
 
+${\color{#00B47E}಄}$ [bodyarchive](https://github.com/bodyarchive) & [kittydummy](https://github.com/kittydummy) as pony town's **Sleepy Weepy & Dummy** (GASA4) couple.ᐟ
+
 ${\color{#00B47E}಄}$ [CloveredFields](https://github.com/Cloveredfields) & [MaceGrounds](https://github.com/MaceGrounds) as pony town's **odyssey** (UUSMP) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [casino-flush](https://github.com/casino-flush) & [prizeflush](https://github.com/prizeflush) as pony town's **Doublefedora** couple.ᐟ
