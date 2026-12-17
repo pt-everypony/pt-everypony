@@ -348,6 +348,8 @@ ${\color{#BF2A24}಄}$ [kazumiofdaphnes](https://github.com/kazumiofdaphnes) is 
 
 ${\color{#BF2A24}಄}$ [kittydummy](https://github.com/kittydummy) is pony town's **Dummy** (GASA4).ᐟ
 
+${\color{#BF2A24}಄}$ [kooiliosps](https://github.com/kooiliosps) is pony town's **George Harrison** (The Beatles).ᐟ
+
 ${\color{#BF2A24}಄}$ [Liquidsmooth](https://github.com/Iiquidsmooth) is pony town's **Eggchan**.ᐟ
 
 ${\color{#BF2A24}಄}$ [lcorp-wingfounder](https://github.com/lcorp-wingfounder) is pony town's **Ayin** (Lobotomy Corporation).ᐟ
@@ -594,6 +596,8 @@ ${\color{#BF2A24}಄}$ [slimeciclee](https://github.com/slimeciclee) is pony tow
 
 ${\color{#BF2A24}಄}$ [s1llyk1ttyb0y](https://github.com/s1llyk1ttyb0y) is pony town's **Ojiro** (MHA).ᐟ
 
+${\color{#BF2A24}಄}$ [sweetclematiscrepe](https://github.com/sweetclematiscrepe) is pony town's **Mizi** (Alien Stage).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -637,6 +641,8 @@ ${\color{#BF2A24}಄}$ [TheDelilahKeen](https://github.com/TheDelilahKeen) is po
 ${\color{#BF2A24}಄}$ [TeaReverie](https://github.com/TeaReverie) is pony town's **Rafayel** (Love And Deepspace).ᐟ
 
 ${\color{#BF2A24}಄}$ [T-wenty-four](https://github.com/T-wenty-four) is pony town's **FroggyDudeMC** (MCYT).ᐟ
+
+${\color{#BF2A24}಄}$ [Travvissrapidd](https://github.com/Travvissrapidd) is pony town's **mick/sniper** (TF2).ᐟ
 
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
