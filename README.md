@@ -278,6 +278,8 @@ ${\color{#BF2A24}಄}$ [gorespit](https://github.com/gorespit) is pony town's **
 
 ${\color{#BF2A24}಄}$ [garunan](https://github.com/garunan) is pony town's **Paul Leskowitz** (Petscop).ᐟ
 
+${\color{#BF2A24}಄}$ [gurokawa](https://github.com/gurokawa) is pony town's **Mello/Mihael Keehl** (Death Note).ᐟ
+
 ${\color{#BF2A24}಄}$ [hood-net](https://github.com/hood-net) is pony town's **Jason Todd** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [holl0wpvrple](https://github.com/holl0wpvrple) is pony town's **Satoru Gojo**.ᐟ
@@ -320,7 +322,7 @@ ${\color{#BF2A24}಄}$ [izuku4life](https://github.com/izuku4life) is pony town'
 
 ${\color{#BF2A24}಄}$ [itazura-tenshi](https://github.com/itazura-tenshi) is pony town's **Diego Brando** (JBA: Steel Ball Run).ᐟ
 
-${\color{#BF2A24}಄}$ [icouldbejohnlennon](https://github.com/icouldbejohnlennon) is pony town's **John Lennon**.ᐟ
+${\color{#BF2A24}಄}$ [johnlennonsjoyfulnight](https://github.com/johnlennonsjoyfulnight) is pony town's **John Lennon**.ᐟ
 
 ${\color{#BF2A24}಄}$ [IMLITERALLYNARANCIA](https://github.com/IMLITERALLYNARANCIA) is pony town's **Narancia Ghirga** (JBA).ᐟ
 
