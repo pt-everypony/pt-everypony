@@ -666,6 +666,8 @@ ${\color{#BF2A24}಄}$ [VERDlCT](https://github.com/VERDlCT) is pony town's **Mr
 
 ${\color{#BF2A24}಄}$ [valden-edgar](https://github.com/valden-edgar) is pony town's **Edgar Valden** (Identity V).ᐟ
 
+${\color{#BF2A24}಄}$ [vxgetaics](https://github.com/vxgetaics) is pony town's **Vegeta** (Dragon Ball).ᐟ
+
 ${\color{#BF2A24}಄}$ [wonderdream404](https://github.com/wonderdream404) is pony town's **Yveltal** (Pokémon).ᐟ
 
 ${\color{#BF2A24}಄}$ [WhenTheSUNdreams](https://github.com/WhenTheSUNdreams) is pony town's **Gebura** (Project Moon).ᐟ
