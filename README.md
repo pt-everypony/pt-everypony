@@ -322,6 +322,8 @@ ${\color{#BF2A24}಄}$ [izuku4life](https://github.com/izuku4life) is pony town'
 
 ${\color{#BF2A24}಄}$ [itazura-tenshi](https://github.com/itazura-tenshi) is pony town's **Diego Brando** (JBA: Steel Ball Run).ᐟ
 
+${\color{#BF2A24}಄}$ [ittydott](https://github.com/ittydott) is pony town's **Link** (legend of Zelda skyward sword.).ᐟ
+
 ${\color{#BF2A24}಄}$ [johnlennonsjoyfulnight](https://github.com/johnlennonsjoyfulnight) is pony town's **John Lennon**.ᐟ
 
 ${\color{#BF2A24}಄}$ [IMLITERALLYNARANCIA](https://github.com/IMLITERALLYNARANCIA) is pony town's **Narancia Ghirga** (JBA).ᐟ
@@ -410,6 +412,8 @@ ${\color{#BF2A24}಄}$ [M4rkus101](https://github.com/M4rkus101) is pony town's 
 
 ${\color{#BF2A24}಄}$ [minvtetech](https://github.com/minvtetech) is pony town's **Minutetech** (MCYT).ᐟ
 
+${\color{#BF2A24}಄}$ [MlSANTHR0PY](https://github.com/MlSANTHR0PY) is pony town's **Rex** (Silver Palace).ᐟ
+
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
 ${\color{#BF2A24}಄}$ [nnyanruto](https://github.com/nnyanruto) is pony town's **Naruto Uzumaki**.ᐟ
@@ -445,6 +449,8 @@ ${\color{#BF2A24}಄}$ [oraclegordon](https://github.com/oraclegordon) is pony t
 ${\color{#BF2A24}಄}$ [OutCold800](https://github.com/OutCold800) is pony town's **Ice Bear** (Medved).ᐟ
 
 ${\color{#BF2A24}಄}$ [opioiid](https://github.com/OPIOIID) is pony town's **Hot Pants** (JBA: Steel Ball Run).ᐟ
+
+${\color{#BF2A24}಄}$ [oblivixnn](https://github.com/oblivixnn) is pony town's **Nagito Komaeda** (SDR2).ᐟ
 
 ${\color{#BF2A24}಄}$ [pupfies](https://github.com/pupfies) is pony town's **Wifies**.ᐟ
 
@@ -646,6 +652,8 @@ ${\color{#BF2A24}಄}$ [T-wenty-four](https://github.com/T-wenty-four) is pony t
 
 ${\color{#BF2A24}಄}$ [Travvissrapidd](https://github.com/Travvissrapidd) is pony town's **mick/sniper** (TF2).ᐟ
 
+${\color{#BF2A24}಄}$ [theemotionalside](https://github.com/theemotionalside) is pony town's **The Heart** (Chonny's Charming Chaos Compendium).ᐟ
+
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
 ${\color{#BF2A24}಄}$ [US3R-N4M317](https://github.com/US3R-N4M317) is pony town's **Wirt** (Over The Garden Wall).ᐟ
@@ -806,6 +814,8 @@ ${\color{#689031}಄}$ [MangoestMango](https://github.com/MangoestMango) fictkin
 ${\color{#689031}಄}$ [MissingTextuer](https://github.com/MissingTextuer) fictkin/heavykins's **Fangsworth** (Regretevator).ᐟ
 
 ${\color{#689031}಄}$ [meichuu](https://github.com/meichuu) fictkin/heavykins's **Newt** (Maze Runner).ᐟ
+
+${\color{#689031}಄}$ [MlSANTHR0PY](https://github.com/MlSANTHR0PY) fictkin/heavykins's **Rex** (Silver Palace).ᐟ
 
 ${\color{#689031}಄}$ [naturalharmoniaa](https://github.com/naturalharmoniaa) fictkin/heavykins's **Natural Harmonia Gropius** (Pokémon).ᐟ
 
@@ -1009,6 +1019,8 @@ ${\color{#FF3060}಄}$ [MxPuzzles](https://github.com/MxPuzzles) N.1 **Gunshow**
 ${\color{#FF3060}಄}$ [mandela-net](https://github.com/mandela-net) N.1 **ToughLuck** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [MYBRIGHTESTST4R](https://github.com/MYBRIGHTESTST4R) N.1 **Haebeom Kwon x Sung Ho** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [MlSANTHR0PY](https://github.com/MlSANTHR0PY) N.1 **Rexgin** (Silver Palace) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [nxvocaine](https://github.com/nxvocaine) N.1 **Kiribaku** shipper.ᐟ
 
