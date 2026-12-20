@@ -136,6 +136,8 @@ ${\color{#BF2A24}಄}$ [B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T) is pony
 
 ${\color{#BF2A24}಄}$ [butchvesto](https://github.com/butchvesto) is pony town's **Spamton** (Deltarune).ᐟ
 
+${\color{#BF2A24}಄}$ [bornwithoutbones](https://github.com/bornwithoutbones) is pony town's **Dick Grayson** (DC).ᐟ
+
 ${\color{#BF2A24}಄}$ [Chemicalshot](https://github.com/Chemicalshot) is pony town's **Wemmbu**.ᐟ
 
 ${\color{#BF2A24}಄}$ [cashreggister](https://github.com/cashreggister) is pony town's **Goomy** (Pokémon).ᐟ
@@ -183,6 +185,8 @@ ${\color{#BF2A24}಄}$ [camrynrapidd](https://github.com/camrynrapidd) is pony t
 ${\color{#BF2A24}಄}$ [ChanceInMyBed](https://github.com/ChanceInMyBed) is pony town's **Scout/Jeremy** (TF2).ᐟ
 
 ${\color{#BF2A24}಄}$ [cowboymountain](https://github.com/cowboymountain) is pony town's **Benny Lafitte** (Supernatural).ᐟ
+
+${\color{#BF2A24}಄}$ [cheru694](https://github.com/cheru694) is pony town's **Himiko Toga** (MHA).ᐟ
 
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
