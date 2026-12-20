@@ -354,6 +354,8 @@ ${\color{#BF2A24}಄}$ [kittydummy](https://github.com/kittydummy) is pony town'
 
 ${\color{#BF2A24}಄}$ [kooiliosps](https://github.com/kooiliosps) is pony town's **George Harrison** (The Beatles).ᐟ
 
+${\color{#BF2A24}಄}$ [KlNGSROAR](https://github.com/KlNGSROAR) is pony town's **Jamil Viper** (Disney Twisted Wonderland).ᐟ
+
 ${\color{#BF2A24}಄}$ [Liquidsmooth](https://github.com/Iiquidsmooth) is pony town's **Eggchan**.ᐟ
 
 ${\color{#BF2A24}಄}$ [lcorp-wingfounder](https://github.com/lcorp-wingfounder) is pony town's **Ayin** (Lobotomy Corporation).ᐟ
@@ -686,6 +688,8 @@ ${\color{#BF2A24}಄}$ [WanderersWife](https://github.com/WanderersWife) is pony
 
 ${\color{#BF2A24}಄}$ [WICKEDPUP](https://github.com/WICKEDPUP) is pony town's **Brusha** (Dandy's World).ᐟ
 
+${\color{#BF2A24}಄}$ [wingedcalamity](https://github.com/wingedcalamity) is pony town's **Absol** (Pokémon).ᐟ
+
 ${\color{#BF2A24}಄}$ [xxjardxgalf-yaoi69xx](https://github.com/xxjardxgalf-yaoi69xx) is pony town's **Jard** (Evade).ᐟ
 
 ${\color{#BF2A24}಄}$ [XNPXO](https://github.com/XNPXO) is pony town's **Pantalone** (Genshin Impact).ᐟ
@@ -871,6 +875,8 @@ ${\color{#689031}಄}$ [witheringpetals](https://github.com/witheringpetals) fic
 
 ${\color{#689031}಄}$ [wickedpup](https://github.com/wickedpup) fictkin/heavykins's **Waxwells** (Dandy's World).ᐟ
 
+${\color{#689031}಄}$ [wingedcalamity](https://github.com/wingedcalamity) fictkin/heavykins's **Absol** (Pokémon).ᐟ
+
 ${\color{#689031}಄}$ [XNPXO](https://github.com/XNPXO) fictkin/heavykins's **Pantalone** (Genshin Impact).ᐟ
 
 ${\color{#689031}಄}$ [Xingqiukisser](https://github.com/Xingqiukisser) fictkin/heavykins's **Xingqiu** (Genshin Impact).ᐟ
@@ -910,6 +916,8 @@ ${\color{#CC9543}಄}$ [CherrieJam](https://github.com/CherrieJam) is **Starscre
 ${\color{#CC9543}಄}$ [CosmeticStar](https://github.com/CosmeticStar) is **Elliott's**
 (Stardew Valley) yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [ceresfull](https://github.com/ceresfull) is **Don Quioxte's** (Limbus Company) yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [disorderlyfashion](https://github.com/disorderlyfashion) is **Verosika's** (Helluva Boss) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [freakedoutboy](https://github.com/freakedoutboy) is **Abel's**  (hazbin hotel) yumeshipper.ᐟ
@@ -919,6 +927,8 @@ ${\color{#CC9543}಄}$ [fragileflaw](https://github.com/fragileflaw) is **Jake L
 ${\color{#CC9543}಄}$ [forgedshadows](https://github.com/forgedshadows) is **Akuma's** (Street Fighter) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [f4ng3d0utt](https://github.com/f4ng3d0utt) is **Toji Fushiguro** (Jujutsu Kaisen) yumeshipper.ᐟ
+
+${\color{#CC9543}಄}$ [Grimembrace](https://github.com/Grimembrace) is **Vee's** (Dandy's World) non-Sharing yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [H41ko0](https://github.com/H41ko0) is **Fire Ring's** (Let Him Go) yumeshipper.ᐟ
 
