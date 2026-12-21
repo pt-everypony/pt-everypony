@@ -188,6 +188,8 @@ ${\color{#BF2A24}಄}$ [cowboymountain](https://github.com/cowboymountain) is po
 
 ${\color{#BF2A24}಄}$ [cheru694](https://github.com/cheru694) is pony town's **Himiko Toga** (MHA).ᐟ
 
+${\color{#BF2A24}಄}$ [ceresfull](https://github.com/ceresfull) is pony town's **Ezra** (Limbus Company).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
@@ -237,6 +239,8 @@ ${\color{#BF2A24}಄}$ [erIkonig](https://github.com/erIkonig) is pony town's **
 ${\color{#BF2A24}಄}$ [enkandikka](https://github.com/enkandikka) is pony town's **Jack Twist** (Brokeback Mountain).ᐟ
 
 ${\color{#BF2A24}಄}$ [ERIC-T-CARTMAN](https://github.com/ERIC-T-CARTMAN) is pony town's **Eric Cartman** (South Park).ᐟ
+
+${\color{#BF2A24}಄}$ [Enchantyy](https://github.com/Enchantyy) is pony town's **Ashswag** (Lifesteal).ᐟ
 
 ${\color{#BF2A24}಄}$ [fukounagirl](https://github.com/fukounagirl) is pony town's **Kaveh** (Genshin Impact).ᐟ
 
@@ -612,6 +616,8 @@ ${\color{#BF2A24}಄}$ [s1llyk1ttyb0y](https://github.com/s1llyk1ttyb0y) is pony
 
 ${\color{#BF2A24}಄}$ [sweetclematiscrepe](https://github.com/sweetclematiscrepe) is pony town's **Mizi** (Alien Stage).ᐟ
 
+${\color{#BF2A24}಄}$ [Soapyypaws](https://github.com/Soapyypaws) is pony town's **Contractee** (Forsaken).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -659,6 +665,8 @@ ${\color{#BF2A24}಄}$ [T-wenty-four](https://github.com/T-wenty-four) is pony t
 ${\color{#BF2A24}಄}$ [Travvissrapidd](https://github.com/Travvissrapidd) is pony town's **mick/sniper** (TF2).ᐟ
 
 ${\color{#BF2A24}಄}$ [theemotionalside](https://github.com/theemotionalside) is pony town's **The Heart** (Chonny's Charming Chaos Compendium).ᐟ
+
+${\color{#BF2A24}಄}$ [TOTAL-EXTERMINATION](https://github.com/TOTAL-EXTERMINATION) is pony town's **007n7** (Roblox).ᐟ
 
 ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony town's **Noli** (ROBLOX, any/all iterations).ᐟ
 
@@ -764,6 +772,8 @@ ${\color{#689031}಄}$ [casino-flush](https://github.com/casino-flush) fictkin/h
 ${\color{#689031}಄}$ [CosmeticStar](https://github.com/CosmeticStar) fictkin/heavykins's **Mommy Mearest** (Friday Night Funkin).ᐟ
 
 ${\color{#689031}಄}$ [Crazybloxer](https://github.com/Crazybloxer) fictkin/heavykins's **Crazyblox** (Roblox/Floodescape).ᐟ
+
+${\color{#689031}಄}$ [ceresfull](https://github.com/ceresfull) fictkin/heavykins's **Netzach** (Lobotomy Corporation).ᐟ
 
 ${\color{#689031}಄}$ [DANZNC](https://github.com/DANZNC) fictkin/heavykins's **Travis Rapid** (The Moon I Rot Behind).ᐟ
 
@@ -1109,6 +1119,8 @@ ${\color{#00B47E}಄}$ [Ddeaniebeanie](https://github.com/Ddeaniebeanie) & [ssam
 ${\color{#00B47E}಄}$ [decayingcorpses](https://github.com/decayingcorpses) & [promiseduo](https://github.com/promiseduo) as pony town's **patchbreakers** (UUSMP) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [emojaymerrick](https://github.com/emojaymerrick) & [winterf0gg](https://github.com/winterf0gg) as pony town's **Davekat** (Dave x Karkat) couple.ᐟ
+
+${\color{#00B47E}಄}$ [elolovesclownzy](https://github.com/elolovesclownzy) & [kazumiofdaphnes](https://github.com/kazumiofdaphnes) as pony town's **Fluxarata** couple.ᐟ
 
 ${\color{#00B47E}಄}$ [god-of-stories](https://github.com/god-of-stories) & [mydigitalescape](https://github.com/mydigitalescape) as pony town's **Brodinsons**  (Thor and Loki from Marvel) familial.ᐟ
 
