@@ -190,6 +190,10 @@ ${\color{#BF2A24}಄}$ [cheru694](https://github.com/cheru694) is pony town's **
 
 ${\color{#BF2A24}಄}$ [ceresfull](https://github.com/ceresfull) is pony town's **Ezra** (Limbus Company).ᐟ
 
+${\color{#BF2A24}಄}$ [Cherry-Bxmb](https://github.com/Cherry-Bxmb) is pony town's **Sakura Kinomoto** (Cardcaptor Sakura).ᐟ
+
+${\color{#BF2A24}಄}$ [casinosdebt](https://github.com/casinosdebt) is pony town's **Lance/Big Game Hunter** (Forsaken).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
@@ -221,6 +225,8 @@ ${\color{#BF2A24}಄}$ [doomedsoda](https://github.com/doomedsoda) is pony town'
 ${\color{#BF2A24}಄}$ [DreamsAndRJX](https://github.com/DreamsAndRJX) is pony town's **Marcelo** (Bridge Mankind Collapse).ᐟ
 
 ${\color{#BF2A24}಄}$ [Duchess-swn](https://github.com/Duchess-swn) is pony town's **Manon** (Deadplate).ᐟ
+
+${\color{#BF2A24}಄}$ [DELUXEB0MB](https://github.com/DELUXEB0MB) is pony town's **Man From The Shadow** (Minecraft Horror Mod).ᐟ
 
 ${\color{#BF2A24}಄}$ [Enveiled](https://github.com/Enveiled) is pony town's **Ghostface** (Dead by Daylight).ᐟ
 
@@ -287,6 +293,8 @@ ${\color{#BF2A24}಄}$ [gorespit](https://github.com/gorespit) is pony town's **
 ${\color{#BF2A24}಄}$ [garunan](https://github.com/garunan) is pony town's **Paul Leskowitz** (Petscop).ᐟ
 
 ${\color{#BF2A24}಄}$ [gurokawa](https://github.com/gurokawa) is pony town's **Mello/Mihael Keehl** (Death Note).ᐟ
+
+${\color{#BF2A24}಄}$ [Gajushi-TsM](https://github.com/Gajushi-TsM) is pony town's **Trafalgar Law** (One Piece).ᐟ
 
 ${\color{#BF2A24}಄}$ [hood-net](https://github.com/hood-net) is pony town's **Jason Todd** (DC).ᐟ
 
@@ -1017,6 +1025,8 @@ $${\color{#87896A}Example\ for\ this\ category:\ @username\ n.1\ "shipname"\ shi
 ${\color{#FF3060}಄}$ [abyssegoistT](https://github.com/abyssegoistT) N.1 **Shadowvanilla** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [aftercigarettes](https://github.com/aftercigarettes) N.1 **Amasai** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [bloodballad](https://github.com/bloodballad) N.1 **bloodballad** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [dandypilled](https://github.com/dandypilled) N.1 **flowerberry** shipper.ᐟ
 
