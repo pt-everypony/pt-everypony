@@ -458,6 +458,8 @@ ${\color{#BF2A24}಄}$ [NosferatuNatis](https://github.com/NosferatuNatis) is po
 
 ${\color{#BF2A24}಄}$ [N4dthoryx](https://github.com/N4dthoryx) is pony town's **Quakitus** (Bliss SMP).ᐟ
 
+${\color{#BF2A24}಄}$ [notinastronaut](https://github.com/notinastronaut) is pony town's **Ryland Grace** (Project Hail Mary).ᐟ
+
 ${\color{#BF2A24}಄}$ [On-the-Heights](https://github.com/On-the-Heights) is pony town's **Waxwell**.ᐟ
 
 ${\color{#BF2A24}಄}$ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) is pony town's **GroxMC** (MCYT).ᐟ
