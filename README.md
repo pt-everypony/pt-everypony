@@ -1206,8 +1206,6 @@ ${\color{#00B47E}಄}$ [WICKEDPUP](https://github.com/WICKEDPUP) & [hauntwick](h
 
 ${\color{#00B47E}಄}$ [yaoiadhd](https://github.com/yaoiadhd) & [yaoiautism](https://github.com/yaoiautism) as pony town's **Phainon & Mydei** (Honkai Star Rail) couple.ᐟ
 
-${\color{#00B47E}಄}$ [zemifhhh](https://github.com/zemifhhh) & [flaskofvodka](https://github.com/flaskofvodka) as pony town's **TomTord** (Eddsworld) couple.ᐟ
-
 ![](https://files.catbox.moe/iagaj1.png)
 
 **${\color{#CDD537}‿  ◟ \space EV \color{#BBC327}E \color{#A1A821}R \color{#8E9800}YT \color{#A1A821}H \color{#BBC327}I \color{#CDD537}NG \color{#CDD537} ◞  ‿}$**
