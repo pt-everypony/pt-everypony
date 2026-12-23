@@ -196,6 +196,8 @@ ${\color{#BF2A24}಄}$ [casinosdebt](https://github.com/casinosdebt) is pony tow
 
 ${\color{#BF2A24}಄}$ [cholisztt](https://github.com/cholisztt) is pony town's **China** (Hetalia).ᐟ
 
+${\color{#BF2A24}಄}$ [charliexanax](https://github.com/charliexanax) is pony town's **Charliexanax** (Animator).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
@@ -744,6 +746,8 @@ ${\color{#BF2A24}಄}$ [yunilaili](https://github.com/yunilaili) is pony town's 
 
 ${\color{#BF2A24}಄}$ [yaoiautism](https://github.com/yaoiautism) is pony town's **Kane204** (Vanishing Of Kane204 ARG).ᐟ
 
+${\color{#BF2A24}಄}$ [yorii-fu](https://github.com/yorii-fu) is pony town's **Shiu Kong** (Jujutsu Kaisen).ᐟ
+
 ${\color{#BF2A24}಄}$ [zydr4t3](https://github.com/zydr4t3) is pony town's **Dan Mandel** (Dan VS.).ᐟ
 
 ${\color{#BF2A24}಄}$ [zephhatred](https://github.com/zephhatred) is pony town's **Germany** (Countryhumans).ᐟ
@@ -1145,6 +1149,8 @@ ${\color{#00B47E}಄}$ [denguemon](https://github.com/denguemon) & [pawzu](https
 ${\color{#00B47E}಄}$ [Ddeaniebeanie](https://github.com/Ddeaniebeanie) & [ssam-moosetracks](https://github.com/ssam-moosetracks) as pony town's **Sam & Dean** duo.ᐟ
 
 ${\color{#00B47E}಄}$ [decayingcorpses](https://github.com/decayingcorpses) & [promiseduo](https://github.com/promiseduo) as pony town's **patchbreakers** (UUSMP) duo.ᐟ
+
+${\color{#00B47E}಄}$ [Deer-RoadKills](https://github.com/Deer-RoadKills) & [sophiethatcher](https://github.com/sophiethatcher) as pony town's **Mistynat** (Yellowjackets) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [emojaymerrick](https://github.com/emojaymerrick) & [winterf0gg](https://github.com/winterf0gg) as pony town's **Davekat** (Dave x Karkat) couple.ᐟ
 
