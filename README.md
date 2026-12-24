@@ -202,6 +202,8 @@ ${\color{#BF2A24}಄}$ [charliexanax](https://github.com/charliexanax) is pony t
 
 ${\color{#BF2A24}಄}$ [CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) is pony town's **Bee** (Bee and Puppycat).ᐟ
 
+${\color{#BF2A24}಄}$ [courtofgotham](https://github.com/courtofgotham) is pony town's **Gotham City** (DC).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
@@ -650,6 +652,8 @@ ${\color{#BF2A24}಄}$ [Soapyypaws](https://github.com/Soapyypaws) is pony town'
 
 ${\color{#BF2A24}಄}$ [sweetwinee](https://github.com/sweetwinee) is pony town's **Chuuya Nakahara** (BSD).ᐟ
 
+${\color{#BF2A24}಄}$ [schpoodle](https://github.com/schpoodle) is pony town's **schpood** (MCYT).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
@@ -810,6 +814,8 @@ ${\color{#689031}಄}$ [CosmeticStar](https://github.com/CosmeticStar) fictkin/h
 ${\color{#689031}಄}$ [Crazybloxer](https://github.com/Crazybloxer) fictkin/heavykins's **Crazyblox** (Roblox/Floodescape).ᐟ
 
 ${\color{#689031}಄}$ [ceresfull](https://github.com/ceresfull) fictkin/heavykins's **Netzach** (Lobotomy Corporation).ᐟ
+
+${\color{#689031}಄}$ [courtofgotham]() fictkin/heavykins's **Tim Drake** (DC).ᐟ
 
 ${\color{#689031}಄}$ [DANZNC](https://github.com/DANZNC) fictkin/heavykins's **Travis Rapid** (The Moon I Rot Behind).ᐟ
 
@@ -1213,6 +1219,8 @@ ${\color{#00B47E}಄}$ [soapgaz](https://github.com/soapgaz) & [frix6x](https://
 ${\color{#00B47E}಄}$ [soapgaz](https://github.com/soapgaz) & [vladzej](https://github.com/vladzej) as pony town's **Simon Riley & Makarov** (COD) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [Supreme-Angel](https://github.com/Supreme-Angel) & [Omi-lover](https://github.com/Omi-lover) as pony town's **Gabriel & V1** (Ultrakill) couple.ᐟ
+
+${\color{#00B47E}಄}$ [sweetdovey](https://github.com/sweetdovey) & [aspennq](https://github.com/aspennq) as pony town's **One & Two** (OneTwo)couple.ᐟ
 
 ${\color{#00B47E}಄}$ [turntechDoghead](https://github.com/turntechDoghead) & [pouncedeleon](https://github.com/pouncedeleon) as pony town's **Dave Strider & Nepeta Leijon** duo.ᐟ
 
