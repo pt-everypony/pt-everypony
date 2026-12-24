@@ -939,6 +939,8 @@ ${\color{#689031}಄}$ [zandiik](https://github.com/zandiik) fictkin/heavykins's
 
 ${\color{#689031}಄}$ [5P-25](https://github.com/5P-25) fictkin/heavykins's **Five Pebbles** (Rain World).ᐟ
 
+${\color{#689031}಄}$ [0SEVN7](https://github.com/0SEVN7) fictkin/heavykins's **007n7** (Forsaken/Roblox).ᐟ
+
 ![](https://files.catbox.moe/iagaj1.png)
 
 **${\color{#CC9543}‿  ◟ \space YU \color{#E5A74B}M \color{#E5C14B}E \color{#E5D84B}SH \color{#E5C14B}I \color{#E5A74B}P \color{#CC9543}S \color{#CC9543} ◞  ‿}$**
