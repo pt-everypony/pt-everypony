@@ -52,7 +52,7 @@ ${\color{#C78057} ִ ✦\ \color{#FFB97C}Prettiest\ Ponies:}$ [heartofhope](http
 
 ${\color{#C78057} ִ ✦\ \color{#FFB97C}Cutiest\ Ponies:}$ [sl4shingutz](https://github.com/sl4shingutz) ⸝ [pupfies](https://github.com/pupfies) ⸝ [constrz](https://github.com/constrz) ⸝ [V0RTlGERN](https://github.com/V0RTlGERN) ⸝ [ashulynnx](https://github.com/ashulynnx) ⸝ [LAVIEDOTOK](https://github.com/LAVIEDOTOK) ⸝ [lonesomestreet](https://github.com/lonesomestreet) ⸝ [MangoestMango](https://github.com/MangoestMango) ⸝ [Iostsorrows](https://github.com/Iostsorrows)
 
-${\color{#C78057} ִ ✦\ \color{#FFB97C}Cuddle\ Bug:}$ [Epaxialfx](https://github.com/Epaxialfx) ⸝ [dr-vanta](https://github.com/dr-vanta) ⸝ [livingforest](https://github.com/livingforest) ⸝ [KNIFERRIFIC](https://github.com/KNIFERRIFIC) ⸝ [xoxo1ia](https://github.com/xoxo1ia) ⸝ [artfufu](https://github.com/artfufu) ⸝ [wickedpup](https://github.com/wickedpup)
+${\color{#C78057} ִ ✦\ \color{#FFB97C}Cuddle\ Bug:}$ [Epaxialfx](https://github.com/Epaxialfx) ⸝ [dr-vanta](https://github.com/dr-vanta) ⸝ [livingforest](https://github.com/livingforest) ⸝ [KNIFERRIFIC](https://github.com/KNIFERRIFIC) ⸝ [xoxo1ia](https://github.com/xoxo1ia) ⸝ [artfufu](https://github.com/artfufu) ⸝ [wickedpup](https://github.com/wickedpup) ⸝ [CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze)
 
   <div align="right">
 
@@ -138,6 +138,8 @@ ${\color{#BF2A24}಄}$ [butchvesto](https://github.com/butchvesto) is pony town'
 
 ${\color{#BF2A24}಄}$ [bornwithoutbones](https://github.com/bornwithoutbones) is pony town's **Dick Grayson** (DC).ᐟ
 
+${\color{#BF2A24}಄}$ [Bajablastted](https://github.com/Bajablastted) is pony town's **Rin Itoshi** (Blue Lock).ᐟ
+
 ${\color{#BF2A24}಄}$ [Chemicalshot](https://github.com/Chemicalshot) is pony town's **Wemmbu**.ᐟ
 
 ${\color{#BF2A24}಄}$ [cashreggister](https://github.com/cashreggister) is pony town's **Goomy** (Pokémon).ᐟ
@@ -197,6 +199,8 @@ ${\color{#BF2A24}಄}$ [casinosdebt](https://github.com/casinosdebt) is pony tow
 ${\color{#BF2A24}಄}$ [cholisztt](https://github.com/cholisztt) is pony town's **China** (Hetalia).ᐟ
 
 ${\color{#BF2A24}಄}$ [charliexanax](https://github.com/charliexanax) is pony town's **Charliexanax** (Animator).ᐟ
+
+${\color{#BF2A24}಄}$ [CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) is pony town's **Bee** (Bee and Puppycat).ᐟ
 
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
@@ -404,6 +408,8 @@ ${\color{#BF2A24}಄}$ [lamanchacarnival](https://github.com/lamanchacarnival) i
 
 ${\color{#BF2A24}಄}$ [loyalobsession](https://github.com/loyalobsession) is pony town's **Pompompurin** (Sanrio).ᐟ
 
+${\color{#BF2A24}಄}$ [lcvesick](https://github.com/lcvesick) is pony town's **Ranpo Edogawa** (BSD).ᐟ
+
 ${\color{#BF2A24}಄}$ [MASTEROFMETAL](https://github.com/MASTEROFMETAL) is pony town's **Draco** (Brawl Stars).ᐟ
 
 ${\color{#BF2A24}಄}$ [MaceGrounds](https://github.com/MaceGrounds) is pony town's **Parrotx2**.ᐟ
@@ -443,6 +449,8 @@ ${\color{#BF2A24}಄}$ [MlSANTHR0PY](https://github.com/MlSANTHR0PY) is pony tow
 ${\color{#BF2A24}಄}$ [meowfilled](https://github.com/meowfilled) is pony town's **Stan Marsh** (South Park).ᐟ
 
 ${\color{#BF2A24}಄}$ [meccaca](https://github.com/meccaca) is pony town's **Diavolo** (JJBA).ᐟ
+
+${\color{#BF2A24}಄}$ [miisaee](https://github.com/miisaee) is pony town's **Sae Itoshi** (Blue Lock).ᐟ
 
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
@@ -639,6 +647,8 @@ ${\color{#BF2A24}಄}$ [s1llyk1ttyb0y](https://github.com/s1llyk1ttyb0y) is pony
 ${\color{#BF2A24}಄}$ [sweetclematiscrepe](https://github.com/sweetclematiscrepe) is pony town's **Mizi** (Alien Stage).ᐟ
 
 ${\color{#BF2A24}಄}$ [Soapyypaws](https://github.com/Soapyypaws) is pony town's **Contractee** (Forsaken).ᐟ
+
+${\color{#BF2A24}಄}$ [sweetwinee](https://github.com/sweetwinee) is pony town's **Chuuya Nakahara** (BSD).ᐟ
 
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
@@ -897,6 +907,8 @@ ${\color{#689031}಄}$ [S9okeishere](https://github.com/S9okeishere) fictkin/hea
 
 ${\color{#689031}಄}$ [sanguinesilence](https://github.com/sanguinesilence) fictkin/heavykins's **Blot The Ink Blob** (Dandy's World).ᐟ
 
+${\color{#689031}಄}$ [S4NDRONE](https://github.com/S4NDRONE) fictkin/heavykins's **Sandrone** (Genshin Impact).ᐟ
+
 ${\color{#689031}಄}$ [T0R4X](https://github.com/T0R4X) fictkin/heavykins's **Medic** (TF2).ᐟ
 
 ${\color{#689031}಄}$ [twhiddleston](https://github.com/twhiddleston) fictkin/heavykins's **Thomas Sharpe** (Crimson Peak).ᐟ
@@ -1010,6 +1022,8 @@ ${\color{#CC9543}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is **Tim Wrig
 
 ${\color{#CC9543}಄}$ [scythe-phightingl0ver](https://github.com/scythe-phightingl0ver) is **Scythe's** (Phighting) Voidsharing yumeshipper.ᐟ
 
+${\color{#FF3060}಄}$ [S4NDRONE](https://github.com/S4NDRONE) N.1 **Sandbina** (Genshin Impact) shipper.ᐟ
+
 ${\color{#CC9543}಄}$ [ThosePizz4s](https://github.com/ThosePizz4s) is **Apart's** (Sakamoto Days) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [VAMPIRE-SPAWN](https://github.com/VAMPIRE-SPAWN) is **Astarion's** (Baldurs Gate 3) yumeshipper.ᐟ
@@ -1023,6 +1037,8 @@ ${\color{#CC9543}಄}$ [vampirediares](https://github.com/vampirediares) is **Ka
 ${\color{#CC9543}಄}$ [witheringpetals](https://github.com/witheringpetals) is hyper-sharing **Two Time's** yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [wikiliusdarling](https://github.com/wikiliusdarling) is **Wikilius's** yumeshipper.ᐟ
+
+${\color{#CC9543}಄}$ [WanderersWife](https://github.com/WanderersWife) is **Wanderer/Scara/Kabuki** (Genshin Impact) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [z4warud0](https://github.com/z4warud0) is **Josuke Higashikata's** (JJBA) yumeshipper.ᐟ
 
