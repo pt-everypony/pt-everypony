@@ -921,6 +921,8 @@ ${\color{#689031}಄}$ [velvettoru](https://github.com/velvettoru) fictkin/heavy
 
 ${\color{#689031}಄}$ [v0xtekz](https://github.com/v0xtekz) fictkin/heavykins's **Amity Blight** (The Owl House).ᐟ
 
+${\color{#689031}಄}$ [voidpup](https://github.com/voidpup) fictkin/heavykins's **Noli** (Forsaken/Roblox).ᐟ
+
 ${\color{#689031}಄}$ [wifiesh](https://github.com/wifiesh) fictkin/heavykins's **Wifies**.ᐟ
 
 ${\color{#689031}಄}$ [witheringpetals](https://github.com/witheringpetals) fictkin/heavykins's **Azurewrath**.ᐟ
@@ -1219,6 +1221,8 @@ ${\color{#00B47E}಄}$ [T0R4X](https://github.com/T0R4X) & [Noctiluvancy](https:
 ${\color{#00B47E}಄}$ [TheLongLongHoliday](https://github.com/TheLongLongHoliday) & [soukeyeeee](https://github.com/soukeyeeee) as pony town's **Ruikasa** QPR couple.ᐟ
 
 ${\color{#00B47E}಄}$ [Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed) & [BIPH3NYL](https://github.com/BIPH3NYL) as pony town's **Lila & Jaune** duo.ᐟ
+
+${\color{#00B47E}಄}$ [voidpup](https://github.com/voidpup) & [0SEVN7](https://github.com/0SEVN7) as pony town's **Noli & 007n7** couple.ᐟ
 
 ${\color{#00B47E}಄}$ [WICKEDPUP](https://github.com/WICKEDPUP) & [hauntwick](https://github.com/hauntwick) as pony town's **Flameknight** (Dandy's World) couple.ᐟ
 
