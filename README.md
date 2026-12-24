@@ -2,7 +2,7 @@
 
 ![](https://files.catbox.moe/kr1hdc.png)
 
-$\large{\textsf{ᥕᥱᥣᥴ᥆mᥱ ᥱ᥎ᥱrᥡp᥆ᥒᥡ.ᐟ}}$
+$\large{\textsf{ᥕᥱᥣᥴ᥆mᥱ\ ᥱ᥎ᥱrᥡp᥆ᥒᥡ.ᐟ}}$
 
 ${\tiny\color{#505050}in \color{#5B5B5B}s \color{#656565}pir \color{#7A7A7A}ed\ b \color{#8E8E8E}y\ ev \color{#7A7A7A}er\color{#656565}y \color{#5B5B5B}o \color{#505050}ne!}$
 
@@ -30,6 +30,8 @@ ${\color{#E2522B}NOTE:}$
 + for the pairs category tell me if it's a couple or a duo (or something else like familia etc) if you don't say it I will automatically assume and put it as a duo.
 
 + If you didn't get added then you probably forgot to put your GitHub or the character is already got taken.
+
++ 𝙁𝙊𝙍 𝙏𝙃𝙀 𝙇𝙊𝙑𝙀 𝙊𝙁 𝙀𝙑𝙀𝙍𝙔𝙏𝙃𝙄𝙉𝙂 𝙎𝙏𝙊𝙋 𝙎𝙋𝘼𝙈𝙈𝙄𝙉𝙂 𝙈𝙀 𝘼𝘽𝙊𝙐𝙏 𝙏𝙃𝙀 𝙎𝘼𝙈𝙀 𝙋𝙀𝙍𝙎𝙊𝙉 𝙏𝙊 𝘽𝙀 𝙉𝙊𝙈𝙄𝙉𝘼𝙏𝙀𝘿 𝘼𝙎 𝙏𝙀𝙉 𝘿𝙄𝙁𝙁𝙀𝙍𝙀𝙉𝙏 𝘾𝙃𝘼𝙍𝘼𝘾𝙏𝙀𝙍𝙎 𝙊𝙍 𝙊𝙏𝙃𝙀𝙍 𝘽𝙐𝙇𝙇𝙎𝙃𝙄𝙏, 𝙄'𝙈 𝙏𝙄𝙍𝙀𝘿 𝙊𝙁 𝘽𝙀𝙀𝙉 𝙉𝙄𝘾𝙀 𝘼𝙉𝘿 𝙎𝙏𝙄𝙇𝙇 𝘼𝘿𝘿𝙄𝙉𝙂 𝙔𝙊𝙐 𝙄 𝙒𝙄𝙇𝙇 𝘽𝙀 ${\color{#E2522B}𝘽𝙇𝙊𝘾𝙆𝙄𝙉𝙂}$ 𝙎𝙋𝘼𝙈𝙈𝙀𝙍𝙎 𝙇𝙄𝙆𝙀 𝙏𝙃𝙀𝙎𝙀 𝙁𝙍𝙊𝙈 𝙈𝙔 𝙎𝙏𝙍𝘼𝙒 𝘿𝙊𝙉'𝙏 𝘽𝙀 𝙎𝙐𝙍𝙋𝙍𝙄𝙎𝙀𝘿 𝙄𝙁 𝙔𝙊𝙐 𝘿𝙄𝘿𝙉'𝙏 𝙈𝘼𝙆𝙀 𝙄𝙏 𝙄𝙉 𝙃𝙀𝙍𝙀 𝘾𝙐𝙕 𝙔𝙊𝙐 𝙒𝙄𝙇𝙇 𝙆𝙉𝙊𝙒 𝙒𝙃𝙔 𝙄𝙁 𝙔𝙊𝙐 𝘼𝘾𝙏𝙐𝘼𝙇𝙇𝙔 𝙍𝙀𝘼𝘿 𝙏𝙃𝙀 𝙍𝙐𝙇𝙀𝙎.
 
   <div align="center">
     
