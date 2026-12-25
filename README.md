@@ -206,6 +206,8 @@ ${\color{#BF2A24}಄}$ [CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze)
 
 ${\color{#BF2A24}಄}$ [courtofgotham](https://github.com/courtofgotham) is pony town's **Gotham City** (DC).ᐟ
 
+${\color{#BF2A24}಄}$ [C4stleofcrows](https://github.com/C4stleofcrows) is pony town's **Robbie Reyes/Ghost Rider** (Marvel).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
