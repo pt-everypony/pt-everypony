@@ -244,6 +244,8 @@ ${\color{#BF2A24}಄}$ [DELUXEB0MB](https://github.com/DELUXEB0MB) is pony town'
 
 ${\color{#BF2A24}಄}$ [Deer-RoadKills](https://github.com/Deer-RoadKills) is pony town's **Shauna Shipman** (Yellowjackets).ᐟ
 
+${\color{#BF2A24}಄}$ [domainofstars](https://github.com/domainofstars) is pony town's **Cvenash Vishneri** (Psychopomp).ᐟ
+
 ${\color{#BF2A24}಄}$ [Enveiled](https://github.com/Enveiled) is pony town's **Ghostface** (Dead by Daylight).ᐟ
 
 ${\color{#BF2A24}಄}$ [Epaxialfx](https://github.com/Epaxialfx) is pony town's **Epaxialfx** (MCYT).ᐟ
@@ -535,6 +537,8 @@ ${\color{#BF2A24}಄}$ [PrincipalityofSealand](https://github.com/Principalityof
 ${\color{#BF2A24}಄}$ [phiIemon](https://github.com/phiIemon) is pony town's **Johnny Joestar** (JJBA: Steel Ball Run).ᐟ
 
 ${\color{#BF2A24}಄}$ [pupmikaw](https://github.com/pupmikaw) is pony town's **Mafuyu Satou** (Given).ᐟ
+
+${\color{#BF2A24}಄}$ [prezduo](https://github.com/prezduo) is pony town's **Akane Aoi** (Toilet Bound Hanako-Kun).ᐟ
 
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
@@ -843,6 +847,8 @@ ${\color{#689031}಄}$ [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) fictk
 
 ${\color{#689031}಄}$ [fragileflaw](https://github.com/fragileflaw) fictkin/heavykins's **Sebastian** (Stardew Valley).ᐟ
 
+${\color{#689031}಄}$ [fou11egacy](https://github.com/fou11egacy) fictkin/heavykins's **Childe** (Genshin Impact).ᐟ
+
 ${\color{#689031}಄}$ [god-of-stories](https://github.com/god-of-stories) fictkin/heavykins's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#689031}಄}$ [Gatita-here](https://github.com/Gatita-here) fictkin/heavykins's **GroxMC** (MCYT).ᐟ
@@ -1081,6 +1087,8 @@ ${\color{#FF3060}಄}$ [dandypilled](https://github.com/dandypilled) N.1 **flowe
 ${\color{#FF3060}಄}$ [dyletiming](https://github.com/dyletiming) N.1 **Timeknight/soulvester x dyle** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [elolovesclownzy](https://github.com/elolovesclownzy) N.1 **Clownzy** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [fou11egacy](https://github.com/fou11egacy) N.1 **Zhongchi** (Genshin Impact) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [infextion](https://github.com/infextion) N.1 **weskri** (Albert Wesker x Chris Redfield From Resident Evil) shipper.ᐟ
 
