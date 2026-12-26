@@ -716,6 +716,8 @@ ${\color{#BF2A24}಄}$ [UNLEASH-NOLI](https://github.com/UNLEASH-NOLI) is pony t
 
 ${\color{#BF2A24}಄}$ [US3R-N4M317](https://github.com/US3R-N4M317) is pony town's **Wirt** (Over The Garden Wall).ᐟ
 
+${\color{#BF2A24}಄}$ [UikaMisumi-Doloris](https://github.com/UikaMisumi-Doloris) is pony town's **Uika Misumi** (Bang Dream).ᐟ
+
 ${\color{#BF2A24}಄}$ [V0RTlGERN](https://github.com/V0RTlGERN) is pony town's **Oberon Vortigern** (Fate/Grand order).ᐟ
 
 ${\color{#BF2A24}಄}$ [vraxyn](https://github.com/vraxyn) is pony town's **Matsukaze Tenma** (Inazuma Eleven).ᐟ
