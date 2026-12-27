@@ -666,6 +666,8 @@ ${\color{#BF2A24}಄}$ [sweetwinee](https://github.com/sweetwinee) is pony town'
 
 ${\color{#BF2A24}಄}$ [schpoodle](https://github.com/schpoodle) is pony town's **schpood** (MCYT).ᐟ
 
+${\color{#BF2A24}಄}$ [saiiyori](https://github.com/saiiyori) is pony town's **Wendy Testaburger** (South Park).ᐟ
+
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
 ${\color{#BF2A24}಄}$ [ThatPaperCat](https://github.com/ThatPaperCat) is pony town's **Scraps** (Dandy's World).ᐟ
