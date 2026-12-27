@@ -296,6 +296,8 @@ ${\color{#BF2A24}಄}$ [FEMTANYLX](https://github.com/FEMTANYLX) is pony town's 
 
 ${\color{#BF2A24}಄}$ [fuchsiabardofhope](https://github.com/fuchsiabardofhope) is pony town's **Guillotina** (Mewgenics).ᐟ
 
+${\color{#BF2A24}಄}$ [fleurescen](https://github.com/fleurescen) is pony town's **Saeran Choi** (Mystic Messenger).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
@@ -417,6 +419,8 @@ ${\color{#BF2A24}಄}$ [lamanchacarnival](https://github.com/lamanchacarnival) i
 ${\color{#BF2A24}಄}$ [loyalobsession](https://github.com/loyalobsession) is pony town's **Pompompurin** (Sanrio).ᐟ
 
 ${\color{#BF2A24}಄}$ [lcvesick](https://github.com/lcvesick) is pony town's **Ranpo Edogawa** (BSD).ᐟ
+
+${\color{#BF2A24}಄}$ [lanceybro](https://github.com/lanceybro) is pony town's **NearlyAvery** (MCYT/SoulSMP).ᐟ
 
 ${\color{#BF2A24}಄}$ [MASTEROFMETAL](https://github.com/MASTEROFMETAL) is pony town's **Draco** (Brawl Stars).ᐟ
 
@@ -789,6 +793,8 @@ ${\color{#BF2A24}಄}$ [01yaoimaster](https://github.com/01yaoimaster) is pony t
 ${\color{#BF2A24}಄}$ [1-upboy](https://github.com/1-upboy) is pony town's **Mario** (Super Mario bros).ᐟ
 
 ${\color{#BF2A24}಄}$ [2ulloxCaptor](https://github.com/2ulloxCaptor) is pony town's **2ullox** (Homestuck).ᐟ
+
+${\color{#BF2A24}಄}$ [45intherooms](https://github.com/45intherooms) is pony town's **Mia Builder** (Work At A Pizza Place).ᐟ
 
 ![](https://files.catbox.moe/iagaj1.png)
 
