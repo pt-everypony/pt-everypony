@@ -508,6 +508,8 @@ ${\color{#BF2A24}಄}$ [opioiid](https://github.com/OPIOIID) is pony town's **Ho
 
 ${\color{#BF2A24}಄}$ [oblivixnn](https://github.com/oblivixnn) is pony town's **Nagito Komaeda** (SDR2).ᐟ
 
+${\color{#BF2A24}಄}$ [ONE-OR-ElGHT](https://github.com/ONE-OR-ElGHT) is pony town's **Lizuka Souma** (JPOP Group ONE OR EIGHT).ᐟ
+
 ${\color{#BF2A24}಄}$ [pupfies](https://github.com/pupfies) is pony town's **Wifies**.ᐟ
 
 ${\color{#BF2A24}಄}$ [promiseduo](https://github.com/promiseduo) is pony town's **Jaden_man**.ᐟ
