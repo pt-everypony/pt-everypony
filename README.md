@@ -298,6 +298,8 @@ ${\color{#BF2A24}಄}$ [fuchsiabardofhope](https://github.com/fuchsiabardofhope)
 
 ${\color{#BF2A24}಄}$ [fleurescen](https://github.com/fleurescen) is pony town's **Saeran Choi** (Mystic Messenger).ᐟ
 
+${\color{#BF2A24}಄}$ [futurestarkasa](https://github.com/futurestarkasa) is pony town's **Tsukasa Tenma** (Project Sekai).ᐟ
+
 ${\color{#BF2A24}಄}$ [god-of-stories](https://github.com/god-of-stories) is pony town's **Loki Laufeyson** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [Gatita-here](https://github.com/Gatita-here) is pony town's **Mapicc**.ᐟ
@@ -492,6 +494,8 @@ ${\color{#BF2A24}಄}$ [N4dthoryx](https://github.com/N4dthoryx) is pony town's 
 
 ${\color{#BF2A24}಄}$ [notinastronaut](https://github.com/notinastronaut) is pony town's **Ryland Grace** (Project Hail Mary).ᐟ
 
+${\color{#BF2A24}಄}$ [nshoe-X3](https://github.com/nshoe-X3) is pony town's **Pomni** (TADC).ᐟ
+
 ${\color{#BF2A24}಄}$ [On-the-Heights](https://github.com/On-the-Heights) is pony town's **Waxwell**.ᐟ
 
 ${\color{#BF2A24}಄}$ [OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) is pony town's **GroxMC** (MCYT).ᐟ
@@ -544,6 +548,8 @@ ${\color{#BF2A24}಄}$ [pupmikaw](https://github.com/pupmikaw) is pony town's **
 
 ${\color{#BF2A24}಄}$ [prezduo](https://github.com/prezduo) is pony town's **Akane Aoi** (Toilet Bound Hanako-Kun).ᐟ
 
+${\color{#BF2A24}಄}$ [piso4](https://github.com/piso4) is pony town's **Coy Piso** (Bunch Of Friends).ᐟ
+
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
 ${\color{#BF2A24}಄}$ [RE0-MIKAGE](https://github.com/RE0-MIKAGE) is pony town's **Reo Mikage**.ᐟ
@@ -571,6 +577,8 @@ ${\color{#BF2A24}಄}$ [R0DRICK-HEFFLEY](https://github.com/R0DRICK-HEFFLEY) is 
 ${\color{#BF2A24}಄}$ [R3QUI3MSINN3R](https://github.com/R3QUI3MSINN3R) is pony town's **Pizza Guy** (Pizza Game Beta).ᐟ
 
 ${\color{#BF2A24}಄}$ [recyclingcup](https://github.com/recyclingcup) is pony town's **Matt Engarde** (Ace Attorney).ᐟ
+
+${\color{#BF2A24}಄}$ [rodoifo](https://github.com/rodoifo) is pony town's **Jax** (TADC).ᐟ
 
 ${\color{#BF2A24}಄}$ [SillyRynz](https://github.com/SillyRynz) is pony town's **Red Velvet Cookie** (CRK).ᐟ
 
