@@ -208,6 +208,8 @@ ${\color{#BF2A24}಄}$ [courtofgotham](https://github.com/courtofgotham) is pony
 
 ${\color{#BF2A24}಄}$ [C4stleofcrows](https://github.com/C4stleofcrows) is pony town's **Robbie Reyes/Ghost Rider** (Marvel).ᐟ
 
+${\color{#BF2A24}಄}$ [ceekom](https://github.com/ceekom) is pony town's **Takemichi** (Tokyo Revengers).ᐟ
+
 ${\color{#BF2A24}಄}$ [duckseatbreads](https://github.com/duckseatbreads) is pony town's **John Constantine** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [decayingcrow](https://github.com/decayingcrow) is pony town's **Davesprite** (Homestuck).ᐟ
@@ -236,7 +238,7 @@ ${\color{#BF2A24}಄}$ [Davelowkey](https://github.com/Davelowkey) is pony town'
 
 ${\color{#BF2A24}಄}$ [doomedsoda](https://github.com/doomedsoda) is pony town's **Mafuyu**.ᐟ
 
-${\color{#BF2A24}಄}$ [DreamsAndRJX](https://github.com/DreamsAndRJX) is pony town's **Marcelo** (Bridge Mankind Collapse).ᐟ
+${\color{#BF2A24}಄}$ [DreamsAndRJX](https://github.com/DreamsAndRJX) is pony town's **Kleve** (Slendytubbies).ᐟ
 
 ${\color{#BF2A24}಄}$ [Duchess-swn](https://github.com/Duchess-swn) is pony town's **Manon** (Deadplate).ᐟ
 
@@ -320,6 +322,8 @@ ${\color{#BF2A24}಄}$ [gurokawa](https://github.com/gurokawa) is pony town's **
 
 ${\color{#BF2A24}಄}$ [Gajushi-TsM](https://github.com/Gajushi-TsM) is pony town's **Trafalgar Law** (One Piece).ᐟ
 
+${\color{#BF2A24}಄}$ [grians-d0vecote](https://github.com/grians-d0vecote) is pony town's **Grian** (MCYT).ᐟ
+
 ${\color{#BF2A24}಄}$ [hood-net](https://github.com/hood-net) is pony town's **Jason Todd** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [holl0wpvrple](https://github.com/holl0wpvrple) is pony town's **Satoru Gojo**.ᐟ
@@ -350,11 +354,13 @@ ${\color{#BF2A24}಄}$ [Hetm0ngi](https://github.com/Hetm0ngi) is pony town's **
 
 ${\color{#BF2A24}಄}$ [hyp3rdeath](https://github.com/hyp3rdeath) is pony town's **Doey** (Poppy Playtime).ᐟ
 
+${\color{#BF2A24}಄}$ [hatreddirector](https://github.com/hatreddirector) is pony town's **P1 Dude** (Postal).ᐟ
+
 ${\color{#BF2A24}಄}$ [itrap-2245](https://github.com/itrap-2245) is pony town's **Itrapped** .ᐟ
 
 ${\color{#BF2A24}಄}$ [iwanttoholdyourhand](https://github.com/iwanttoholdyourhand) is pony town's **James Madison**.ᐟ
 
-${\color{#BF2A24}಄}$ [injectinemedessa](https://github.com/injectinemedessa) is pony town's **Medessa Injectine** (Dandy’s World).ᐟ
+${\color{#BF2A24}಄}$ [injectinemedessa](https://gihthub.com/injectinemedessa) is pony town's **Medessa Injectine** (Dandy’s World).ᐟ
 
 ${\color{#BF2A24}಄}$ [ivokltz](https://github.com/ivokltz) is pony town's **Tom Kaulitz** (Tokio Hotel).ᐟ
 
@@ -363,6 +369,8 @@ ${\color{#BF2A24}಄}$ [izuku4life](https://github.com/izuku4life) is pony town'
 ${\color{#BF2A24}಄}$ [itazura-tenshi](https://github.com/itazura-tenshi) is pony town's **Diego Brando** (JJBA: Steel Ball Run).ᐟ
 
 ${\color{#BF2A24}಄}$ [ittydott](https://github.com/ittydott) is pony town's **Link** (legend of Zelda skyward sword.).ᐟ
+
+${\color{#BF2A24}಄}$ [infernnus](https://github.com/infernnus) is pony town's **Gordon Porlock** (The Audiodrama Red Valley).ᐟ
 
 ${\color{#BF2A24}಄}$ [johnlennonsjoyfulnight](https://github.com/johnlennonsjoyfulnight) is pony town's **John Lennon**.ᐟ
 
@@ -582,6 +590,10 @@ ${\color{#BF2A24}಄}$ [recyclingcup](https://github.com/recyclingcup) is pony t
 
 ${\color{#BF2A24}಄}$ [rodoifo](https://github.com/rodoifo) is pony town's **Jax** (TADC).ᐟ
 
+${\color{#BF2A24}಄}$ [RunawayCar](https://github.com/RunawayCar) is pony town's **Na-Hun** (Bittersweet Sentence).ᐟ
+
+${\color{#BF2A24}಄}$ [riverglacier](https://github.com/riverglacier) is pony town's **Joseph Joost** (Surface Tension).ᐟ
+
 ${\color{#BF2A24}಄}$ [SillyRynz](https://github.com/SillyRynz) is pony town's **Red Velvet Cookie** (CRK).ᐟ
 
 ${\color{#BF2A24}಄}$ [Sxarixiez](https://github.com/Sxarixiez) is pony town's **Subspace Tripmine** (Phighting).ᐟ
@@ -677,6 +689,8 @@ ${\color{#BF2A24}಄}$ [sweetwinee](https://github.com/sweetwinee) is pony town'
 ${\color{#BF2A24}಄}$ [schpoodle](https://github.com/schpoodle) is pony town's **schpood** (MCYT).ᐟ
 
 ${\color{#BF2A24}಄}$ [saiiyori](https://github.com/saiiyori) is pony town's **Wendy Testaburger** (South Park).ᐟ
+
+${\color{#BF2A24}಄}$ [s1llybb0kari](https://github.com/s1llybb0kari) is pony town's **Bbokari** (SKZOO).ᐟ
 
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
@@ -931,7 +945,7 @@ ${\color{#689031}಄}$ [SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHU
 
 ${\color{#689031}಄}$ [Supreme-Angel](https://github.com/Supreme-Angel) fictkin/heavykins's **Gabriel** (Ultrakill).ᐟ
 
-${\color{#689031}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzianz) fictkin/heavykins's **Shelly** (DwitheringpetalsWorld).ᐟ
+${\color{#689031}಄}$ [ShellzyFossilzianz](https://github.com/ShellzyFossilzianz) fictkin/heavykins's **Shelly** (Dandy's World).ᐟ
 
 ${\color{#689031}಄}$ [starfollower](https://github.com/starfollower) fictkin/heavykins's **Rocket** (Phighting).ᐟ
 
@@ -994,6 +1008,8 @@ $${\color{#87896A}Example\ for\ this\ category:\ @username\ is\ "character's"\ y
 ${\color{#CC9543}಄}$ [act-of-love](https://github.com/act-of-love) is **Arthur Morgan's** (RDR2) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [ayatosbathwater](https://github.com/ayatosbathwater) is **Kamisato Ayato's** yumeshipper.ᐟ
+
+${\color{#CC9543}಄}$ [ArthiaCarnation](https://github.com/ArthiaCarnation) is **Venti** (Genshin Impact) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [Cuddling-Encouraged-heavily-Dnc](https://github.com/Cuddling-Encouraged-heavily-Dnc) is **1x1x1x1's** yumeshipper.ᐟ
 
@@ -1294,6 +1310,8 @@ ${\color{#CDD537}಄}$ [kiwiconiccc](https://github.com/kiwiconiccc) is pony tow
 ${\color{#CDD537}಄}$ [KETCHUP-CFSR](https://github.com/KETCHUP-CFSR) is pony town's **Ketchup**.ᐟ
 
 ${\color{#CDD537}಄}$ [MUSTARD-CFSR](https://github.com/MUSTARD-CFSR) is pony town's **Mustard**.ᐟ
+
+${\color{#CDD537}಄}$ [on-lyne](https://github.com/on-lyne) is pony town's **Vampire**.ᐟ
 
 ${\color{#CDD537}಄}$ [pwppy](https://github.com/pwppy) is pony town's **Puppy**.ᐟ
 
