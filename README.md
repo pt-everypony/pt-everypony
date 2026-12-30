@@ -114,6 +114,8 @@ ${\color{#BF2A24}಄}$ [aftercigarettes](https://github.com/aftercigarettes) is 
 
 ${\color{#BF2A24}಄}$ [aran-yun](https://github.com/aran-yun) is pony town's **Aran Yun**  (Where The Two Flowers Meet).ᐟ
 
+${\color{#BF2A24}಄}$ [aprettywreck](https://github.com/aprettywreck) is pony town's **Sonic** (Sonic The Hedgehog).ᐟ
+
 ${\color{#BF2A24}಄}$ [Bigguykoi](https://github.com/BIGGUYKOI) is pony town's **Tony Stark** (Marvel).ᐟ
 
 ${\color{#BF2A24}಄}$ [blindidolworship](https://github.com/blindidolworship) is pony town's **Wallter Brickstone** (Regretevator).ᐟ
@@ -474,6 +476,10 @@ ${\color{#BF2A24}಄}$ [meccaca](https://github.com/meccaca) is pony town's **Di
 
 ${\color{#BF2A24}಄}$ [miisaee](https://github.com/miisaee) is pony town's **Sae Itoshi** (Blue Lock).ᐟ
 
+${\color{#BF2A24}಄}$ [milk-natchanon](https://github.com/milk-natchanon) is pony town's **Milk Natchanon** (Thai Actor).ᐟ
+
+${\color{#BF2A24}಄}$ [mercuriously](https://github.com/mercuriously) is pony town's **OG Anunoby** (NBA).ᐟ
+
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
 ${\color{#BF2A24}಄}$ [nnyanruto](https://github.com/nnyanruto) is pony town's **Naruto Uzumaki**.ᐟ
@@ -517,6 +523,8 @@ ${\color{#BF2A24}಄}$ [opioiid](https://github.com/OPIOIID) is pony town's **Ho
 ${\color{#BF2A24}಄}$ [oblivixnn](https://github.com/oblivixnn) is pony town's **Nagito Komaeda** (SDR2).ᐟ
 
 ${\color{#BF2A24}಄}$ [ONE-OR-ElGHT](https://github.com/ONE-OR-ElGHT) is pony town's **Lizuka Souma** (JPOP Group ONE OR EIGHT).ᐟ
+
+${\color{#BF2A24}಄}$ [ozinator](https://github.com/ozinator) is pony town's **Bryan Hodukavich** (Resident Evil 2026).ᐟ
 
 ${\color{#BF2A24}಄}$ [pupfies](https://github.com/pupfies) is pony town's **Wifies**.ᐟ
 
@@ -686,7 +694,7 @@ ${\color{#BF2A24}಄}$ [Soapyypaws](https://github.com/Soapyypaws) is pony town'
 
 ${\color{#BF2A24}಄}$ [sweetwinee](https://github.com/sweetwinee) is pony town's **Chuuya Nakahara** (BSD).ᐟ
 
-${\color{#BF2A24}಄}$ [schpoodle](https://github.com/schpoodle) is pony town's **schpood** (MCYT).ᐟ
+${\color{#BF2A24}಄}$ [schpoodle](https://github.com/schpoodle) is pony town's **Schpood** (MCYT).ᐟ
 
 ${\color{#BF2A24}಄}$ [saiiyori](https://github.com/saiiyori) is pony town's **Wendy Testaburger** (South Park).ᐟ
 
@@ -959,6 +967,8 @@ ${\color{#689031}಄}$ [sanguinesilence](https://github.com/sanguinesilence) fic
 
 ${\color{#689031}಄}$ [S4NDRONE](https://github.com/S4NDRONE) fictkin/heavykins's **Sandrone** (Genshin Impact).ᐟ
 
+${\color{#BF2A24}಄}$ [spokefied](https://github.com/spokefied) is pony town's **Roshambogames** (Bliss SMP).ᐟ
+
 ${\color{#689031}಄}$ [T0R4X](https://github.com/T0R4X) fictkin/heavykins's **Medic** (TF2).ᐟ
 
 ${\color{#689031}಄}$ [twhiddleston](https://github.com/twhiddleston) fictkin/heavykins's **Thomas Sharpe** (Crimson Peak).ᐟ
@@ -1204,8 +1214,6 @@ $${\color{#87896A}+\ you\ can\ put\ the\ duo's\ name\ instead\ of\ the\ characte
 
 ${\color{#00B47E}಄}$ [amechanirl](https://github.com/amechanirl) & [erIkonig](https://github.com/erIkonig) as pony town's **Nursefather & Apprentice Respectively** (Limbus Company) duo.ᐟ
 
-${\color{#00B47E}಄}$ [B00SF3R](https://github.com/B00SF3R) & [Juniiiiii](https://github.com/Juniiiiii) as pony town's **Inversion** (Boosfer & Wemmbu UUSMP) duo.ᐟ
-
 ${\color{#00B47E}಄}$ [bodyarchive](https://github.com/bodyarchive) & [kittydummy](https://github.com/kittydummy) as pony town's **Sleepy Weepy & Dummy** (GASA4) couple.ᐟ
 
 ${\color{#00B47E}಄}$ [CloveredFields](https://github.com/Cloveredfields) & [MaceGrounds](https://github.com/MaceGrounds) as pony town's **odyssey** (UUSMP) duo.ᐟ
@@ -1231,6 +1239,8 @@ ${\color{#00B47E}಄}$ [god-of-stories](https://github.com/god-of-stories) & [my
 ${\color{#00B47E}಄}$ [Heart0fGold](https://github.com/Heart0fGold) & [Ham-milton](https://github.com/Ham-milton) as pony town's **Michel Ney & Jean Lannes** duo.ᐟ
 
 ${\color{#00B47E}಄}$ [itrap-2245](https://github.com/itrap-2245) & [SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST) as pony town's **Frozendebt** couple.ᐟ
+
+${\color{#00B47E}಄}$ [infernnus](https://github.com/infernnus) & [schpoodle](https://github.com/schpoodle) as pony town's **Warren Godby & Gordon Porlock** (Red Valley Audiodrama) duo.ᐟ
 
 ${\color{#00B47E}಄}$ [L0VES1CKK](https://github.com/L0VES1CKK) & [inf3ct3dd](https://github.com/inf3ct3dd) as pony town's **Pokerface** (chance x noli eni au) couple.ᐟ 
 
