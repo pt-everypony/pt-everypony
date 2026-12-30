@@ -326,6 +326,8 @@ ${\color{#BF2A24}಄}$ [Gajushi-TsM](https://github.com/Gajushi-TsM) is pony tow
 
 ${\color{#BF2A24}಄}$ [grians-d0vecote](https://github.com/grians-d0vecote) is pony town's **Grian** (MCYT).ᐟ
 
+${\color{#BF2A24}಄}$ [gayjardiner](https://github.com/gayjardiner) is pony town's **Jay Gardiner**.ᐟ
+
 ${\color{#BF2A24}಄}$ [hood-net](https://github.com/hood-net) is pony town's **Jason Todd** (DC).ᐟ
 
 ${\color{#BF2A24}಄}$ [holl0wpvrple](https://github.com/holl0wpvrple) is pony town's **Satoru Gojo**.ᐟ
@@ -374,9 +376,11 @@ ${\color{#BF2A24}಄}$ [ittydott](https://github.com/ittydott) is pony town's **
 
 ${\color{#BF2A24}಄}$ [infernnus](https://github.com/infernnus) is pony town's **Gordon Porlock** (The Audiodrama Red Valley).ᐟ
 
-${\color{#BF2A24}಄}$ [johnlennonsjoyfulnight](https://github.com/johnlennonsjoyfulnight) is pony town's **John Lennon**.ᐟ
-
 ${\color{#BF2A24}಄}$ [IMLITERALLYNARANCIA](https://github.com/IMLITERALLYNARANCIA) is pony town's **Narancia Ghirga** (JJBA).ᐟ
+
+${\color{#BF2A24}಄}$ [llBATMAN](https://github.com/llBATMAN) is pony town's **Laughing Batman** (DC).ᐟ
+
+${\color{#BF2A24}಄}$ [johnlennonsjoyfulnight](https://github.com/johnlennonsjoyfulnight) is pony town's **John Lennon**.ᐟ
 
 ${\color{#BF2A24}಄}$ [Jeverus](https://github.com/Jeverus) is pony town's **Slasher** (Forsaken).ᐟ
 
@@ -479,6 +483,8 @@ ${\color{#BF2A24}಄}$ [miisaee](https://github.com/miisaee) is pony town's **Sa
 ${\color{#BF2A24}಄}$ [milk-natchanon](https://github.com/milk-natchanon) is pony town's **Milk Natchanon** (Thai Actor).ᐟ
 
 ${\color{#BF2A24}಄}$ [mercuriously](https://github.com/mercuriously) is pony town's **OG Anunoby** (NBA).ᐟ
+
+${\color{#BF2A24}಄}$ [mentos-lair](https://github.com/mentos-lair) is pony town's **Vee** (Dandy's World).ᐟ
 
 ${\color{#BF2A24}಄}$ [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **Skid's Dad** (Spooky Month).ᐟ
 
@@ -904,6 +910,8 @@ ${\color{#689031}಄}$ [Heart0fGold](https://github.com/Heart0fGold) fictkin/hea
 ${\color{#689031}಄}$ [itrap-2245](https://github.com/itrap-2245) fictkin/heavykins's **Itrapped**.ᐟ
 
 ${\color{#689031}಄}$ [lvy-Painty](https://github.com/lvy-Painty) fictkin/heavykins's **Fan** (Inanimate Insanity).ᐟ
+
+${\color{#689031}಄}$ [llBATMAN](https://github.com/llBATMAN) fictkin/heavykins's **Batman** (DC).ᐟ
 
 ${\color{#689031}಄}$ [Jeverus](https://github.com/Jeverus) fictkin/heavykins's **Slasher** (Forsaken).ᐟ
 
