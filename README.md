@@ -438,6 +438,8 @@ ${\color{#BF2A24}಄}$ [lcvesick](https://github.com/lcvesick) is pony town's **
 
 ${\color{#BF2A24}಄}$ [lanceybro](https://github.com/lanceybro) is pony town's **NearlyAvery** (MCYT/SoulSMP).ᐟ
 
+${\color{#BF2A24}಄}$ [loki-friggason](https://github.com/loki-friggason) is pony town's **Mantis** (Marvel).ᐟ
+
 ${\color{#BF2A24}಄}$ [MASTEROFMETAL](https://github.com/MASTEROFMETAL) is pony town's **Draco** (Brawl Stars).ᐟ
 
 ${\color{#BF2A24}಄}$ [MaceGrounds](https://github.com/MaceGrounds) is pony town's **Parrotx2**.ᐟ
@@ -574,6 +576,8 @@ ${\color{#BF2A24}಄}$ [prezduo](https://github.com/prezduo) is pony town's **Ak
 
 ${\color{#BF2A24}಄}$ [piso4](https://github.com/piso4) is pony town's **Coy Piso** (Bunch Of Friends).ᐟ
 
+${\color{#BF2A24}಄}$ [petrovasrose](https://github.com/petrovasrose) is pony town's **Katherine Pierce** (The Vampire Diaries).ᐟ
+
 ${\color{#BF2A24}಄}$ [radiant-zero](https://github.com/radiant-zero) is pony town's **scarlet** (friday night fever).ᐟ
 
 ${\color{#BF2A24}಄}$ [RE0-MIKAGE](https://github.com/RE0-MIKAGE) is pony town's **Reo Mikage**.ᐟ
@@ -607,6 +611,8 @@ ${\color{#BF2A24}಄}$ [rodoifo](https://github.com/rodoifo) is pony town's **Ja
 ${\color{#BF2A24}಄}$ [RunawayCar](https://github.com/RunawayCar) is pony town's **Na-Hun** (Bittersweet Sentence).ᐟ
 
 ${\color{#BF2A24}಄}$ [riverglacier](https://github.com/riverglacier) is pony town's **Joseph Joost** (Surface Tension).ᐟ
+
+${\color{#BF2A24}಄}$ [rakviyem](https://github.com/rakviyem) is pony town's **Skyfire** (Transformers).ᐟ
 
 ${\color{#BF2A24}಄}$ [SillyRynz](https://github.com/SillyRynz) is pony town's **Red Velvet Cookie** (CRK).ᐟ
 
@@ -705,6 +711,8 @@ ${\color{#BF2A24}಄}$ [schpoodle](https://github.com/schpoodle) is pony town's 
 ${\color{#BF2A24}಄}$ [saiiyori](https://github.com/saiiyori) is pony town's **Wendy Testaburger** (South Park).ᐟ
 
 ${\color{#BF2A24}಄}$ [s1llybb0kari](https://github.com/s1llybb0kari) is pony town's **Bbokari** (SKZOO).ᐟ
+
+${\color{#BF2A24}಄}$ [spokefied](https://github.com/spokefied) is pony town's **Roshambogames** (MCYT).ᐟ
 
 ${\color{#BF2A24}಄}$ [toyayagi](https://github.com/toyayagi) is pony town's **Aoyagi Toya** (PJSK).ᐟ
 
@@ -975,7 +983,7 @@ ${\color{#689031}಄}$ [sanguinesilence](https://github.com/sanguinesilence) fic
 
 ${\color{#689031}಄}$ [S4NDRONE](https://github.com/S4NDRONE) fictkin/heavykins's **Sandrone** (Genshin Impact).ᐟ
 
-${\color{#BF2A24}಄}$ [spokefied](https://github.com/spokefied) is pony town's **Roshambogames** (Bliss SMP).ᐟ
+${\color{#689031}಄}$ [spokefied](https://github.com/spokefied) fictkin/heavykins's **Quakitus** (Bliss SMP).ᐟ
 
 ${\color{#689031}಄}$ [T0R4X](https://github.com/T0R4X) fictkin/heavykins's **Medic** (TF2).ᐟ
 
@@ -1069,6 +1077,8 @@ ${\color{#CC9543}಄}$ [lovelydrug](https://github.com/lovelydrug) is **Sylus's*
 ${\color{#CC9543}಄}$ [Iwasbehindit](https://github.com/Iwasbehindit) is **Khonshu's** (Moonknight) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [LAWRlE](https://github.com/LAWRlE) is **lawrie's** yumeshipper.ᐟ
+
+${\color{#CC9543}಄}$ [loki-friggason](https://github.com/loki-friggason) is **Damon Salvatore** yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [mydearmeIancholy](https://github.com/mydearmeIancholy) is **Demoman's** (Team Fortress 2) yumeshipper.ᐟ
 
@@ -1297,6 +1307,8 @@ ${\color{#00B47E}಄}$ [TheLongLongHoliday](https://github.com/TheLongLongHolida
 ${\color{#00B47E}಄}$ [Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed) & [BIPH3NYL](https://github.com/BIPH3NYL) as pony town's **Lila & Jaune** duo.ᐟ
 
 ${\color{#00B47E}಄}$ [voidpup](https://github.com/voidpup) & [0SEVN7](https://github.com/0SEVN7) as pony town's **Noli & 007n7** couple.ᐟ
+
+${\color{#00B47E}಄}$ [VArtfultrust](https://github.com/VArtfultrust) & [pupphen](https://github.com/pupphen) as pony town's **Squidswag** (Squiddo & Ashwag MCYT) couple.ᐟ
 
 ${\color{#00B47E}಄}$ [WICKEDPUP](https://github.com/WICKEDPUP) & [hauntwick](https://github.com/hauntwick) as pony town's **Flameknight** (Dandy's World) couple.ᐟ
 
