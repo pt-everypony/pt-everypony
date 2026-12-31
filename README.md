@@ -1078,7 +1078,7 @@ ${\color{#CC9543}಄}$ [Iwasbehindit](https://github.com/Iwasbehindit) is **Khon
 
 ${\color{#CC9543}಄}$ [LAWRlE](https://github.com/LAWRlE) is **lawrie's** yumeshipper.ᐟ
 
-${\color{#CC9543}಄}$ [loki-friggason](https://github.com/loki-friggason) is **Damon Salvatore** yumeshipper.ᐟ
+${\color{#CC9543}಄}$ [loki-friggason](https://github.com/loki-friggason) is **Damon Salvatore's** yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [mydearmeIancholy](https://github.com/mydearmeIancholy) is **Demoman's** (Team Fortress 2) yumeshipper.ᐟ
 
