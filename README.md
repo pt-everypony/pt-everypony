@@ -1106,8 +1106,6 @@ ${\color{#CC9543}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is **Tim Wrig
 
 ${\color{#CC9543}಄}$ [scythe-phightingl0ver](https://github.com/scythe-phightingl0ver) is **Scythe's** (Phighting) Voidsharing yumeshipper.ᐟ
 
-${\color{#FF3060}಄}$ [S4NDRONE](https://github.com/S4NDRONE) N.1 **Sandbina** (Genshin Impact) shipper.ᐟ
-
 ${\color{#CC9543}಄}$ [ThosePizz4s](https://github.com/ThosePizz4s) is **Apart's** (Sakamoto Days) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [VAMPIRE-SPAWN](https://github.com/VAMPIRE-SPAWN) is **Astarion's** (Baldurs Gate 3) yumeshipper.ᐟ
@@ -1199,6 +1197,8 @@ ${\color{#FF3060}಄}$ [soapgaz](https://github.com/soapgaz) N.1 **soapgaz** (CO
 ${\color{#FF3060}಄}$ [str4wb3rrym00nzz](https://github.com/str4wb3rrym00nzz) N.1 **Moonberry** shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [silly-woka](https://github.com/silly-woka) N.1 **Travdev** shipper.ᐟ
+
+${\color{#FF3060}಄}$ [S4NDRONE](https://github.com/S4NDRONE) N.1 **Sandbina** (Genshin Impact) shipper.ᐟ
 
 ${\color{#FF3060}಄}$ [T0R4X](https://github.com/T0R4X) N.1 **Swordvan** (TF2) shipper.ᐟ
 
