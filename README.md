@@ -1106,6 +1106,8 @@ ${\color{#CC9543}಄}$ [STAN-O-WAR](https://github.com/STAN-O-WAR) is **Tim Wrig
 
 ${\color{#CC9543}಄}$ [scythe-phightingl0ver](https://github.com/scythe-phightingl0ver) is **Scythe's** (Phighting) Voidsharing yumeshipper.ᐟ
 
+${\color{#CC9543}಄}$ [SUBWAYMASTER](https://github.com/SUBWAYMASTER) is **Ingo & Emmet's** (Pokémon) polyamorous yumeshipper.ᐟ
+
 ${\color{#CC9543}಄}$ [ThosePizz4s](https://github.com/ThosePizz4s) is **Apart's** (Sakamoto Days) yumeshipper.ᐟ
 
 ${\color{#CC9543}಄}$ [VAMPIRE-SPAWN](https://github.com/VAMPIRE-SPAWN) is **Astarion's** (Baldurs Gate 3) yumeshipper.ᐟ
